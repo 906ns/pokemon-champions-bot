@@ -1,0 +1,5270 @@
+[
+  {
+    "id": "n3",
+    "name": "フシギバナ",
+    "types": [
+      "くさ",
+      "どく"
+    ],
+    "no": "003",
+    "hp": 80,
+    "attack": 82,
+    "defense": 83,
+    "sp_attack": 100,
+    "sp_defense": 100,
+    "speed": 80,
+    "total": 525,
+    "url": "https://yakkun.com/ch/zukan/n3"
+  },
+  {
+    "id": "n3m",
+    "name": "メガフシギバナ",
+    "types": [
+      "くさ",
+      "どく"
+    ],
+    "no": "003",
+    "hp": 80,
+    "attack": 100,
+    "defense": 123,
+    "sp_attack": 122,
+    "sp_defense": 120,
+    "speed": 80,
+    "total": 625,
+    "url": "https://yakkun.com/ch/zukan/n3m"
+  },
+  {
+    "id": "n6",
+    "name": "リザードン",
+    "types": [
+      "ほのお",
+      "ひこう"
+    ],
+    "no": "006",
+    "hp": 78,
+    "attack": 84,
+    "defense": 78,
+    "sp_attack": 109,
+    "sp_defense": 85,
+    "speed": 100,
+    "total": 534,
+    "url": "https://yakkun.com/ch/zukan/n6"
+  },
+  {
+    "id": "n6x",
+    "name": "メガリザードンX",
+    "types": [
+      "ほのお",
+      "ドラゴン"
+    ],
+    "no": "006",
+    "hp": 78,
+    "attack": 130,
+    "defense": 111,
+    "sp_attack": 130,
+    "sp_defense": 85,
+    "speed": 100,
+    "total": 634,
+    "url": "https://yakkun.com/ch/zukan/n6x"
+  },
+  {
+    "id": "n6y",
+    "name": "メガリザードンY",
+    "types": [
+      "ほのお",
+      "ひこう"
+    ],
+    "no": "006",
+    "hp": 78,
+    "attack": 104,
+    "defense": 78,
+    "sp_attack": 159,
+    "sp_defense": 115,
+    "speed": 100,
+    "total": 634,
+    "url": "https://yakkun.com/ch/zukan/n6y"
+  },
+  {
+    "id": "n9",
+    "name": "カメックス",
+    "types": [
+      "みず"
+    ],
+    "no": "009",
+    "hp": 79,
+    "attack": 83,
+    "defense": 100,
+    "sp_attack": 85,
+    "sp_defense": 105,
+    "speed": 78,
+    "total": 530,
+    "url": "https://yakkun.com/ch/zukan/n9"
+  },
+  {
+    "id": "n9m",
+    "name": "メガカメックス",
+    "types": [
+      "みず"
+    ],
+    "no": "009",
+    "hp": 79,
+    "attack": 103,
+    "defense": 120,
+    "sp_attack": 135,
+    "sp_defense": 115,
+    "speed": 78,
+    "total": 630,
+    "url": "https://yakkun.com/ch/zukan/n9m"
+  },
+  {
+    "id": "n15",
+    "name": "スピアー",
+    "types": [
+      "むし",
+      "どく"
+    ],
+    "no": "015",
+    "hp": 65,
+    "attack": 90,
+    "defense": 40,
+    "sp_attack": 45,
+    "sp_defense": 80,
+    "speed": 75,
+    "total": 395,
+    "url": "https://yakkun.com/ch/zukan/n15"
+  },
+  {
+    "id": "n15m",
+    "name": "メガスピアー",
+    "types": [
+      "むし",
+      "どく"
+    ],
+    "no": "015",
+    "hp": 65,
+    "attack": 150,
+    "defense": 40,
+    "sp_attack": 15,
+    "sp_defense": 80,
+    "speed": 145,
+    "total": 495,
+    "url": "https://yakkun.com/ch/zukan/n15m"
+  },
+  {
+    "id": "n18",
+    "name": "ピジョット",
+    "types": [
+      "ノーマル",
+      "ひこう"
+    ],
+    "no": "018",
+    "hp": 83,
+    "attack": 80,
+    "defense": 75,
+    "sp_attack": 70,
+    "sp_defense": 70,
+    "speed": 101,
+    "total": 479,
+    "url": "https://yakkun.com/ch/zukan/n18"
+  },
+  {
+    "id": "n18m",
+    "name": "メガピジョット",
+    "types": [
+      "ノーマル",
+      "ひこう"
+    ],
+    "no": "018",
+    "hp": 83,
+    "attack": 80,
+    "defense": 80,
+    "sp_attack": 135,
+    "sp_defense": 80,
+    "speed": 121,
+    "total": 579,
+    "url": "https://yakkun.com/ch/zukan/n18m"
+  },
+  {
+    "id": "n24",
+    "name": "アーボック",
+    "types": [
+      "どく"
+    ],
+    "no": "024",
+    "hp": 60,
+    "attack": 95,
+    "defense": 69,
+    "sp_attack": 65,
+    "sp_defense": 79,
+    "speed": 80,
+    "total": 448,
+    "url": "https://yakkun.com/ch/zukan/n24"
+  },
+  {
+    "id": "n25",
+    "name": "ピカチュウ",
+    "types": [
+      "でんき"
+    ],
+    "no": "025",
+    "hp": 35,
+    "attack": 55,
+    "defense": 40,
+    "sp_attack": 50,
+    "sp_defense": 50,
+    "speed": 90,
+    "total": 320,
+    "url": "https://yakkun.com/ch/zukan/n25"
+  },
+  {
+    "id": "n26",
+    "name": "ライチュウ",
+    "types": [
+      "でんき"
+    ],
+    "no": "026",
+    "hp": 60,
+    "attack": 90,
+    "defense": 55,
+    "sp_attack": 90,
+    "sp_defense": 80,
+    "speed": 110,
+    "total": 485,
+    "url": "https://yakkun.com/ch/zukan/n26"
+  },
+  {
+    "id": "n26a",
+    "name": "ライチュウ(アローラ)",
+    "types": [
+      "でんき",
+      "エスパー"
+    ],
+    "no": "026",
+    "hp": 60,
+    "attack": 85,
+    "defense": 50,
+    "sp_attack": 95,
+    "sp_defense": 85,
+    "speed": 110,
+    "total": 485,
+    "url": "https://yakkun.com/ch/zukan/n26a"
+  },
+  {
+    "id": "n26x",
+    "name": "メガライチュウX",
+    "types": [
+      "でんき"
+    ],
+    "no": "026",
+    "hp": 60,
+    "attack": 135,
+    "defense": 95,
+    "sp_attack": 90,
+    "sp_defense": 95,
+    "speed": 110,
+    "total": 585,
+    "url": "https://yakkun.com/ch/zukan/n26x"
+  },
+  {
+    "id": "n26y",
+    "name": "メガライチュウY",
+    "types": [
+      "でんき"
+    ],
+    "no": "026",
+    "hp": 60,
+    "attack": 100,
+    "defense": 55,
+    "sp_attack": 160,
+    "sp_defense": 80,
+    "speed": 130,
+    "total": 585,
+    "url": "https://yakkun.com/ch/zukan/n26y"
+  },
+  {
+    "id": "n36",
+    "name": "ピクシー",
+    "types": [
+      "フェアリー"
+    ],
+    "no": "036",
+    "hp": 95,
+    "attack": 70,
+    "defense": 73,
+    "sp_attack": 95,
+    "sp_defense": 90,
+    "speed": 60,
+    "total": 483,
+    "url": "https://yakkun.com/ch/zukan/n36"
+  },
+  {
+    "id": "n36m",
+    "name": "メガピクシー",
+    "types": [
+      "フェアリー",
+      "ひこう"
+    ],
+    "no": "036",
+    "hp": 95,
+    "attack": 80,
+    "defense": 93,
+    "sp_attack": 135,
+    "sp_defense": 110,
+    "speed": 70,
+    "total": 583,
+    "url": "https://yakkun.com/ch/zukan/n36m"
+  },
+  {
+    "id": "n38",
+    "name": "キュウコン",
+    "types": [
+      "ほのお"
+    ],
+    "no": "038",
+    "hp": 73,
+    "attack": 76,
+    "defense": 75,
+    "sp_attack": 81,
+    "sp_defense": 100,
+    "speed": 100,
+    "total": 505,
+    "url": "https://yakkun.com/ch/zukan/n38"
+  },
+  {
+    "id": "n38a",
+    "name": "キュウコン(アローラ)",
+    "types": [
+      "こおり",
+      "フェアリー"
+    ],
+    "no": "038",
+    "hp": 73,
+    "attack": 67,
+    "defense": 75,
+    "sp_attack": 81,
+    "sp_defense": 100,
+    "speed": 109,
+    "total": 505,
+    "url": "https://yakkun.com/ch/zukan/n38a"
+  },
+  {
+    "id": "n45",
+    "name": "ラフレシア",
+    "types": [
+      "くさ",
+      "どく"
+    ],
+    "no": "045",
+    "hp": 75,
+    "attack": 80,
+    "defense": 85,
+    "sp_attack": 110,
+    "sp_defense": 90,
+    "speed": 50,
+    "total": 490,
+    "url": "https://yakkun.com/ch/zukan/n45"
+  },
+  {
+    "id": "n59",
+    "name": "ウインディ",
+    "types": [
+      "ほのお"
+    ],
+    "no": "059",
+    "hp": 90,
+    "attack": 110,
+    "defense": 80,
+    "sp_attack": 100,
+    "sp_defense": 80,
+    "speed": 95,
+    "total": 555,
+    "url": "https://yakkun.com/ch/zukan/n59"
+  },
+  {
+    "id": "n59h",
+    "name": "ウインディ(ヒスイ)",
+    "types": [
+      "ほのお",
+      "いわ"
+    ],
+    "no": "059",
+    "hp": 95,
+    "attack": 115,
+    "defense": 80,
+    "sp_attack": 95,
+    "sp_defense": 80,
+    "speed": 90,
+    "total": 555,
+    "url": "https://yakkun.com/ch/zukan/n59h"
+  },
+  {
+    "id": "n65",
+    "name": "フーディン",
+    "types": [
+      "エスパー"
+    ],
+    "no": "065",
+    "hp": 55,
+    "attack": 50,
+    "defense": 45,
+    "sp_attack": 135,
+    "sp_defense": 95,
+    "speed": 120,
+    "total": 500,
+    "url": "https://yakkun.com/ch/zukan/n65"
+  },
+  {
+    "id": "n65m",
+    "name": "メガフーディン",
+    "types": [
+      "エスパー"
+    ],
+    "no": "065",
+    "hp": 55,
+    "attack": 50,
+    "defense": 65,
+    "sp_attack": 175,
+    "sp_defense": 105,
+    "speed": 150,
+    "total": 600,
+    "url": "https://yakkun.com/ch/zukan/n65m"
+  },
+  {
+    "id": "n68",
+    "name": "カイリキー",
+    "types": [
+      "かくとう"
+    ],
+    "no": "068",
+    "hp": 90,
+    "attack": 130,
+    "defense": 80,
+    "sp_attack": 65,
+    "sp_defense": 85,
+    "speed": 55,
+    "total": 505,
+    "url": "https://yakkun.com/ch/zukan/n68"
+  },
+  {
+    "id": "n71",
+    "name": "ウツボット",
+    "types": [
+      "くさ",
+      "どく"
+    ],
+    "no": "071",
+    "hp": 80,
+    "attack": 105,
+    "defense": 65,
+    "sp_attack": 100,
+    "sp_defense": 70,
+    "speed": 70,
+    "total": 490,
+    "url": "https://yakkun.com/ch/zukan/n71"
+  },
+  {
+    "id": "n71m",
+    "name": "メガウツボット",
+    "types": [
+      "くさ",
+      "どく"
+    ],
+    "no": "071",
+    "hp": 80,
+    "attack": 125,
+    "defense": 85,
+    "sp_attack": 135,
+    "sp_defense": 95,
+    "speed": 70,
+    "total": 590,
+    "url": "https://yakkun.com/ch/zukan/n71m"
+  },
+  {
+    "id": "n80",
+    "name": "ヤドラン",
+    "types": [
+      "みず",
+      "エスパー"
+    ],
+    "no": "080",
+    "hp": 95,
+    "attack": 75,
+    "defense": 110,
+    "sp_attack": 100,
+    "sp_defense": 80,
+    "speed": 30,
+    "total": 490,
+    "url": "https://yakkun.com/ch/zukan/n80"
+  },
+  {
+    "id": "n80g",
+    "name": "ヤドラン(ガラル)",
+    "types": [
+      "どく",
+      "エスパー"
+    ],
+    "no": "080",
+    "hp": 95,
+    "attack": 100,
+    "defense": 95,
+    "sp_attack": 100,
+    "sp_defense": 70,
+    "speed": 30,
+    "total": 490,
+    "url": "https://yakkun.com/ch/zukan/n80g"
+  },
+  {
+    "id": "n80m",
+    "name": "メガヤドラン",
+    "types": [
+      "みず",
+      "エスパー"
+    ],
+    "no": "080",
+    "hp": 95,
+    "attack": 75,
+    "defense": 180,
+    "sp_attack": 130,
+    "sp_defense": 80,
+    "speed": 30,
+    "total": 590,
+    "url": "https://yakkun.com/ch/zukan/n80m"
+  },
+  {
+    "id": "n94",
+    "name": "ゲンガー",
+    "types": [
+      "ゴースト",
+      "どく"
+    ],
+    "no": "094",
+    "hp": 60,
+    "attack": 65,
+    "defense": 60,
+    "sp_attack": 130,
+    "sp_defense": 75,
+    "speed": 110,
+    "total": 500,
+    "url": "https://yakkun.com/ch/zukan/n94"
+  },
+  {
+    "id": "n94m",
+    "name": "メガゲンガー",
+    "types": [
+      "ゴースト",
+      "どく"
+    ],
+    "no": "094",
+    "hp": 60,
+    "attack": 65,
+    "defense": 80,
+    "sp_attack": 170,
+    "sp_defense": 95,
+    "speed": 130,
+    "total": 600,
+    "url": "https://yakkun.com/ch/zukan/n94m"
+  },
+  {
+    "id": "n977",
+    "name": "サーフゴー",
+    "types": [
+      "はがね",
+      "ゴースト"
+    ],
+    "no": "1000",
+    "hp": 87,
+    "attack": 60,
+    "defense": 95,
+    "sp_attack": 133,
+    "sp_defense": 91,
+    "speed": 84,
+    "total": 550,
+    "url": "https://yakkun.com/ch/zukan/n977"
+  },
+  {
+    "id": "n1025",
+    "name": "ヤバソチャ",
+    "types": [
+      "くさ",
+      "ゴースト"
+    ],
+    "no": "1013",
+    "hp": 71,
+    "attack": 60,
+    "defense": 106,
+    "sp_attack": 121,
+    "sp_defense": 80,
+    "speed": 70,
+    "total": 508,
+    "url": "https://yakkun.com/ch/zukan/n1025"
+  },
+  {
+    "id": "n1023",
+    "name": "ブリジュラス",
+    "types": [
+      "はがね",
+      "ドラゴン"
+    ],
+    "no": "1018",
+    "hp": 90,
+    "attack": 105,
+    "defense": 130,
+    "sp_attack": 125,
+    "sp_defense": 65,
+    "speed": 85,
+    "total": 600,
+    "url": "https://yakkun.com/ch/zukan/n1023"
+  },
+  {
+    "id": "n1013",
+    "name": "カミツオロチ",
+    "types": [
+      "くさ",
+      "ドラゴン"
+    ],
+    "no": "1019",
+    "hp": 106,
+    "attack": 80,
+    "defense": 110,
+    "sp_attack": 120,
+    "sp_defense": 80,
+    "speed": 44,
+    "total": 540,
+    "url": "https://yakkun.com/ch/zukan/n1013"
+  },
+  {
+    "id": "n115",
+    "name": "ガルーラ",
+    "types": [
+      "ノーマル"
+    ],
+    "no": "115",
+    "hp": 105,
+    "attack": 95,
+    "defense": 80,
+    "sp_attack": 40,
+    "sp_defense": 80,
+    "speed": 90,
+    "total": 490,
+    "url": "https://yakkun.com/ch/zukan/n115"
+  },
+  {
+    "id": "n115m",
+    "name": "メガガルーラ",
+    "types": [
+      "ノーマル"
+    ],
+    "no": "115",
+    "hp": 105,
+    "attack": 125,
+    "defense": 100,
+    "sp_attack": 60,
+    "sp_defense": 100,
+    "speed": 100,
+    "total": 590,
+    "url": "https://yakkun.com/ch/zukan/n115m"
+  },
+  {
+    "id": "n121",
+    "name": "スターミー",
+    "types": [
+      "みず",
+      "エスパー"
+    ],
+    "no": "121",
+    "hp": 60,
+    "attack": 75,
+    "defense": 85,
+    "sp_attack": 100,
+    "sp_defense": 85,
+    "speed": 115,
+    "total": 520,
+    "url": "https://yakkun.com/ch/zukan/n121"
+  },
+  {
+    "id": "n121m",
+    "name": "メガスターミー",
+    "types": [
+      "みず",
+      "エスパー"
+    ],
+    "no": "121",
+    "hp": 60,
+    "attack": 100,
+    "defense": 105,
+    "sp_attack": 130,
+    "sp_defense": 105,
+    "speed": 120,
+    "total": 620,
+    "url": "https://yakkun.com/ch/zukan/n121m"
+  },
+  {
+    "id": "n127",
+    "name": "カイロス",
+    "types": [
+      "むし"
+    ],
+    "no": "127",
+    "hp": 65,
+    "attack": 125,
+    "defense": 100,
+    "sp_attack": 55,
+    "sp_defense": 70,
+    "speed": 85,
+    "total": 500,
+    "url": "https://yakkun.com/ch/zukan/n127"
+  },
+  {
+    "id": "n127m",
+    "name": "メガカイロス",
+    "types": [
+      "むし",
+      "ひこう"
+    ],
+    "no": "127",
+    "hp": 65,
+    "attack": 155,
+    "defense": 120,
+    "sp_attack": 65,
+    "sp_defense": 90,
+    "speed": 105,
+    "total": 600,
+    "url": "https://yakkun.com/ch/zukan/n127m"
+  },
+  {
+    "id": "n128",
+    "name": "ケンタロス",
+    "types": [
+      "ノーマル"
+    ],
+    "no": "128",
+    "hp": 75,
+    "attack": 100,
+    "defense": 95,
+    "sp_attack": 40,
+    "sp_defense": 70,
+    "speed": 110,
+    "total": 490,
+    "url": "https://yakkun.com/ch/zukan/n128"
+  },
+  {
+    "id": "n128a",
+    "name": "ケンタロス(パルデア単)",
+    "types": [
+      "かくとう"
+    ],
+    "no": "128",
+    "hp": 75,
+    "attack": 110,
+    "defense": 105,
+    "sp_attack": 30,
+    "sp_defense": 70,
+    "speed": 100,
+    "total": 490,
+    "url": "https://yakkun.com/ch/zukan/n128a"
+  },
+  {
+    "id": "n128b",
+    "name": "ケンタロス(パルデア炎)",
+    "types": [
+      "かくとう",
+      "ほのお"
+    ],
+    "no": "128",
+    "hp": 75,
+    "attack": 110,
+    "defense": 105,
+    "sp_attack": 30,
+    "sp_defense": 70,
+    "speed": 100,
+    "total": 490,
+    "url": "https://yakkun.com/ch/zukan/n128b"
+  },
+  {
+    "id": "n128c",
+    "name": "ケンタロス(パルデア水)",
+    "types": [
+      "かくとう",
+      "みず"
+    ],
+    "no": "128",
+    "hp": 75,
+    "attack": 110,
+    "defense": 105,
+    "sp_attack": 30,
+    "sp_defense": 70,
+    "speed": 100,
+    "total": 490,
+    "url": "https://yakkun.com/ch/zukan/n128c"
+  },
+  {
+    "id": "n130",
+    "name": "ギャラドス",
+    "types": [
+      "みず",
+      "ひこう"
+    ],
+    "no": "130",
+    "hp": 95,
+    "attack": 125,
+    "defense": 79,
+    "sp_attack": 60,
+    "sp_defense": 100,
+    "speed": 81,
+    "total": 540,
+    "url": "https://yakkun.com/ch/zukan/n130"
+  },
+  {
+    "id": "n130m",
+    "name": "メガギャラドス",
+    "types": [
+      "みず",
+      "あく"
+    ],
+    "no": "130",
+    "hp": 95,
+    "attack": 155,
+    "defense": 109,
+    "sp_attack": 70,
+    "sp_defense": 130,
+    "speed": 81,
+    "total": 640,
+    "url": "https://yakkun.com/ch/zukan/n130m"
+  },
+  {
+    "id": "n132",
+    "name": "メタモン",
+    "types": [
+      "ノーマル"
+    ],
+    "no": "132",
+    "hp": 48,
+    "attack": 48,
+    "defense": 48,
+    "sp_attack": 48,
+    "sp_defense": 48,
+    "speed": 48,
+    "total": 288,
+    "url": "https://yakkun.com/ch/zukan/n132"
+  },
+  {
+    "id": "n134",
+    "name": "シャワーズ",
+    "types": [
+      "みず"
+    ],
+    "no": "134",
+    "hp": 130,
+    "attack": 65,
+    "defense": 60,
+    "sp_attack": 110,
+    "sp_defense": 95,
+    "speed": 65,
+    "total": 525,
+    "url": "https://yakkun.com/ch/zukan/n134"
+  },
+  {
+    "id": "n135",
+    "name": "サンダース",
+    "types": [
+      "でんき"
+    ],
+    "no": "135",
+    "hp": 65,
+    "attack": 65,
+    "defense": 60,
+    "sp_attack": 110,
+    "sp_defense": 95,
+    "speed": 130,
+    "total": 525,
+    "url": "https://yakkun.com/ch/zukan/n135"
+  },
+  {
+    "id": "n136",
+    "name": "ブースター",
+    "types": [
+      "ほのお"
+    ],
+    "no": "136",
+    "hp": 65,
+    "attack": 130,
+    "defense": 60,
+    "sp_attack": 95,
+    "sp_defense": 110,
+    "speed": 65,
+    "total": 525,
+    "url": "https://yakkun.com/ch/zukan/n136"
+  },
+  {
+    "id": "n142",
+    "name": "プテラ",
+    "types": [
+      "いわ",
+      "ひこう"
+    ],
+    "no": "142",
+    "hp": 80,
+    "attack": 105,
+    "defense": 65,
+    "sp_attack": 60,
+    "sp_defense": 75,
+    "speed": 130,
+    "total": 515,
+    "url": "https://yakkun.com/ch/zukan/n142"
+  },
+  {
+    "id": "n142m",
+    "name": "メガプテラ",
+    "types": [
+      "いわ",
+      "ひこう"
+    ],
+    "no": "142",
+    "hp": 80,
+    "attack": 135,
+    "defense": 85,
+    "sp_attack": 70,
+    "sp_defense": 95,
+    "speed": 150,
+    "total": 615,
+    "url": "https://yakkun.com/ch/zukan/n142m"
+  },
+  {
+    "id": "n143",
+    "name": "カビゴン",
+    "types": [
+      "ノーマル"
+    ],
+    "no": "143",
+    "hp": 160,
+    "attack": 110,
+    "defense": 65,
+    "sp_attack": 65,
+    "sp_defense": 110,
+    "speed": 30,
+    "total": 540,
+    "url": "https://yakkun.com/ch/zukan/n143"
+  },
+  {
+    "id": "n149",
+    "name": "カイリュー",
+    "types": [
+      "ドラゴン",
+      "ひこう"
+    ],
+    "no": "149",
+    "hp": 91,
+    "attack": 134,
+    "defense": 95,
+    "sp_attack": 100,
+    "sp_defense": 100,
+    "speed": 80,
+    "total": 600,
+    "url": "https://yakkun.com/ch/zukan/n149"
+  },
+  {
+    "id": "n149m",
+    "name": "メガカイリュー",
+    "types": [
+      "ドラゴン",
+      "ひこう"
+    ],
+    "no": "149",
+    "hp": 91,
+    "attack": 124,
+    "defense": 115,
+    "sp_attack": 145,
+    "sp_defense": 125,
+    "speed": 100,
+    "total": 700,
+    "url": "https://yakkun.com/ch/zukan/n149m"
+  },
+  {
+    "id": "n154",
+    "name": "メガニウム",
+    "types": [
+      "くさ"
+    ],
+    "no": "154",
+    "hp": 80,
+    "attack": 82,
+    "defense": 100,
+    "sp_attack": 83,
+    "sp_defense": 100,
+    "speed": 80,
+    "total": 525,
+    "url": "https://yakkun.com/ch/zukan/n154"
+  },
+  {
+    "id": "n154m",
+    "name": "メガメガニウム",
+    "types": [
+      "くさ",
+      "フェアリー"
+    ],
+    "no": "154",
+    "hp": 80,
+    "attack": 92,
+    "defense": 115,
+    "sp_attack": 143,
+    "sp_defense": 115,
+    "speed": 80,
+    "total": 625,
+    "url": "https://yakkun.com/ch/zukan/n154m"
+  },
+  {
+    "id": "n157",
+    "name": "バクフーン",
+    "types": [
+      "ほのお"
+    ],
+    "no": "157",
+    "hp": 78,
+    "attack": 84,
+    "defense": 78,
+    "sp_attack": 109,
+    "sp_defense": 85,
+    "speed": 100,
+    "total": 534,
+    "url": "https://yakkun.com/ch/zukan/n157"
+  },
+  {
+    "id": "n157h",
+    "name": "バクフーン(ヒスイ)",
+    "types": [
+      "ほのお",
+      "ゴースト"
+    ],
+    "no": "157",
+    "hp": 73,
+    "attack": 84,
+    "defense": 78,
+    "sp_attack": 119,
+    "sp_defense": 85,
+    "speed": 95,
+    "total": 534,
+    "url": "https://yakkun.com/ch/zukan/n157h"
+  },
+  {
+    "id": "n160",
+    "name": "オーダイル",
+    "types": [
+      "みず"
+    ],
+    "no": "160",
+    "hp": 85,
+    "attack": 105,
+    "defense": 100,
+    "sp_attack": 79,
+    "sp_defense": 83,
+    "speed": 78,
+    "total": 530,
+    "url": "https://yakkun.com/ch/zukan/n160"
+  },
+  {
+    "id": "n160m",
+    "name": "メガオーダイル",
+    "types": [
+      "みず",
+      "ドラゴン"
+    ],
+    "no": "160",
+    "hp": 85,
+    "attack": 160,
+    "defense": 125,
+    "sp_attack": 89,
+    "sp_defense": 93,
+    "speed": 78,
+    "total": 630,
+    "url": "https://yakkun.com/ch/zukan/n160m"
+  },
+  {
+    "id": "n168",
+    "name": "アリアドス",
+    "types": [
+      "むし",
+      "どく"
+    ],
+    "no": "168",
+    "hp": 70,
+    "attack": 90,
+    "defense": 70,
+    "sp_attack": 60,
+    "sp_defense": 70,
+    "speed": 40,
+    "total": 400,
+    "url": "https://yakkun.com/ch/zukan/n168"
+  },
+  {
+    "id": "n181",
+    "name": "デンリュウ",
+    "types": [
+      "でんき"
+    ],
+    "no": "181",
+    "hp": 90,
+    "attack": 75,
+    "defense": 85,
+    "sp_attack": 115,
+    "sp_defense": 90,
+    "speed": 55,
+    "total": 510,
+    "url": "https://yakkun.com/ch/zukan/n181"
+  },
+  {
+    "id": "n181m",
+    "name": "メガデンリュウ",
+    "types": [
+      "でんき",
+      "ドラゴン"
+    ],
+    "no": "181",
+    "hp": 90,
+    "attack": 95,
+    "defense": 105,
+    "sp_attack": 165,
+    "sp_defense": 110,
+    "speed": 45,
+    "total": 610,
+    "url": "https://yakkun.com/ch/zukan/n181m"
+  },
+  {
+    "id": "n184",
+    "name": "マリルリ",
+    "types": [
+      "みず",
+      "フェアリー"
+    ],
+    "no": "184",
+    "hp": 100,
+    "attack": 50,
+    "defense": 80,
+    "sp_attack": 60,
+    "sp_defense": 80,
+    "speed": 50,
+    "total": 420,
+    "url": "https://yakkun.com/ch/zukan/n184"
+  },
+  {
+    "id": "n186",
+    "name": "ニョロトノ",
+    "types": [
+      "みず"
+    ],
+    "no": "186",
+    "hp": 90,
+    "attack": 75,
+    "defense": 75,
+    "sp_attack": 90,
+    "sp_defense": 100,
+    "speed": 70,
+    "total": 500,
+    "url": "https://yakkun.com/ch/zukan/n186"
+  },
+  {
+    "id": "n196",
+    "name": "エーフィ",
+    "types": [
+      "エスパー"
+    ],
+    "no": "196",
+    "hp": 65,
+    "attack": 65,
+    "defense": 60,
+    "sp_attack": 130,
+    "sp_defense": 95,
+    "speed": 110,
+    "total": 525,
+    "url": "https://yakkun.com/ch/zukan/n196"
+  },
+  {
+    "id": "n197",
+    "name": "ブラッキー",
+    "types": [
+      "あく"
+    ],
+    "no": "197",
+    "hp": 95,
+    "attack": 65,
+    "defense": 110,
+    "sp_attack": 60,
+    "sp_defense": 130,
+    "speed": 65,
+    "total": 525,
+    "url": "https://yakkun.com/ch/zukan/n197"
+  },
+  {
+    "id": "n199",
+    "name": "ヤドキング",
+    "types": [
+      "みず",
+      "エスパー"
+    ],
+    "no": "199",
+    "hp": 95,
+    "attack": 75,
+    "defense": 80,
+    "sp_attack": 100,
+    "sp_defense": 110,
+    "speed": 30,
+    "total": 490,
+    "url": "https://yakkun.com/ch/zukan/n199"
+  },
+  {
+    "id": "n199g",
+    "name": "ヤドキング(ガラル)",
+    "types": [
+      "どく",
+      "エスパー"
+    ],
+    "no": "199",
+    "hp": 95,
+    "attack": 65,
+    "defense": 80,
+    "sp_attack": 110,
+    "sp_defense": 110,
+    "speed": 30,
+    "total": 490,
+    "url": "https://yakkun.com/ch/zukan/n199g"
+  },
+  {
+    "id": "n205",
+    "name": "フォレトス",
+    "types": [
+      "むし",
+      "はがね"
+    ],
+    "no": "205",
+    "hp": 75,
+    "attack": 90,
+    "defense": 140,
+    "sp_attack": 60,
+    "sp_defense": 60,
+    "speed": 40,
+    "total": 465,
+    "url": "https://yakkun.com/ch/zukan/n205"
+  },
+  {
+    "id": "n208",
+    "name": "ハガネール",
+    "types": [
+      "はがね",
+      "じめん"
+    ],
+    "no": "208",
+    "hp": 75,
+    "attack": 85,
+    "defense": 200,
+    "sp_attack": 55,
+    "sp_defense": 65,
+    "speed": 30,
+    "total": 510,
+    "url": "https://yakkun.com/ch/zukan/n208"
+  },
+  {
+    "id": "n208m",
+    "name": "メガハガネール",
+    "types": [
+      "はがね",
+      "じめん"
+    ],
+    "no": "208",
+    "hp": 75,
+    "attack": 125,
+    "defense": 230,
+    "sp_attack": 55,
+    "sp_defense": 95,
+    "speed": 30,
+    "total": 610,
+    "url": "https://yakkun.com/ch/zukan/n208m"
+  },
+  {
+    "id": "n211",
+    "name": "ハリーセン",
+    "types": [
+      "みず",
+      "どく"
+    ],
+    "no": "211",
+    "hp": 65,
+    "attack": 95,
+    "defense": 85,
+    "sp_attack": 55,
+    "sp_defense": 55,
+    "speed": 85,
+    "total": 440,
+    "url": "https://yakkun.com/ch/zukan/n211"
+  },
+  {
+    "id": "n212",
+    "name": "ハッサム",
+    "types": [
+      "むし",
+      "はがね"
+    ],
+    "no": "212",
+    "hp": 70,
+    "attack": 130,
+    "defense": 100,
+    "sp_attack": 55,
+    "sp_defense": 80,
+    "speed": 65,
+    "total": 500,
+    "url": "https://yakkun.com/ch/zukan/n212"
+  },
+  {
+    "id": "n212m",
+    "name": "メガハッサム",
+    "types": [
+      "むし",
+      "はがね"
+    ],
+    "no": "212",
+    "hp": 70,
+    "attack": 150,
+    "defense": 140,
+    "sp_attack": 65,
+    "sp_defense": 100,
+    "speed": 75,
+    "total": 600,
+    "url": "https://yakkun.com/ch/zukan/n212m"
+  },
+  {
+    "id": "n214",
+    "name": "ヘラクロス",
+    "types": [
+      "むし",
+      "かくとう"
+    ],
+    "no": "214",
+    "hp": 80,
+    "attack": 125,
+    "defense": 75,
+    "sp_attack": 40,
+    "sp_defense": 95,
+    "speed": 85,
+    "total": 500,
+    "url": "https://yakkun.com/ch/zukan/n214"
+  },
+  {
+    "id": "n214m",
+    "name": "メガヘラクロス",
+    "types": [
+      "むし",
+      "かくとう"
+    ],
+    "no": "214",
+    "hp": 80,
+    "attack": 185,
+    "defense": 115,
+    "sp_attack": 40,
+    "sp_defense": 105,
+    "speed": 75,
+    "total": 600,
+    "url": "https://yakkun.com/ch/zukan/n214m"
+  },
+  {
+    "id": "n227",
+    "name": "エアームド",
+    "types": [
+      "はがね",
+      "ひこう"
+    ],
+    "no": "227",
+    "hp": 65,
+    "attack": 80,
+    "defense": 140,
+    "sp_attack": 40,
+    "sp_defense": 70,
+    "speed": 70,
+    "total": 465,
+    "url": "https://yakkun.com/ch/zukan/n227"
+  },
+  {
+    "id": "n227m",
+    "name": "メガエアームド",
+    "types": [
+      "はがね",
+      "ひこう"
+    ],
+    "no": "227",
+    "hp": 65,
+    "attack": 140,
+    "defense": 110,
+    "sp_attack": 40,
+    "sp_defense": 100,
+    "speed": 110,
+    "total": 565,
+    "url": "https://yakkun.com/ch/zukan/n227m"
+  },
+  {
+    "id": "n229",
+    "name": "ヘルガー",
+    "types": [
+      "あく",
+      "ほのお"
+    ],
+    "no": "229",
+    "hp": 75,
+    "attack": 90,
+    "defense": 50,
+    "sp_attack": 110,
+    "sp_defense": 80,
+    "speed": 95,
+    "total": 500,
+    "url": "https://yakkun.com/ch/zukan/n229"
+  },
+  {
+    "id": "n229m",
+    "name": "メガヘルガー",
+    "types": [
+      "あく",
+      "ほのお"
+    ],
+    "no": "229",
+    "hp": 75,
+    "attack": 90,
+    "defense": 90,
+    "sp_attack": 140,
+    "sp_defense": 90,
+    "speed": 115,
+    "total": 600,
+    "url": "https://yakkun.com/ch/zukan/n229m"
+  },
+  {
+    "id": "n248",
+    "name": "バンギラス",
+    "types": [
+      "いわ",
+      "あく"
+    ],
+    "no": "248",
+    "hp": 100,
+    "attack": 134,
+    "defense": 110,
+    "sp_attack": 95,
+    "sp_defense": 100,
+    "speed": 61,
+    "total": 600,
+    "url": "https://yakkun.com/ch/zukan/n248"
+  },
+  {
+    "id": "n248m",
+    "name": "メガバンギラス",
+    "types": [
+      "いわ",
+      "あく"
+    ],
+    "no": "248",
+    "hp": 100,
+    "attack": 164,
+    "defense": 150,
+    "sp_attack": 95,
+    "sp_defense": 120,
+    "speed": 71,
+    "total": 700,
+    "url": "https://yakkun.com/ch/zukan/n248m"
+  },
+  {
+    "id": "n254",
+    "name": "ジュカイン",
+    "types": [
+      "くさ"
+    ],
+    "no": "254",
+    "hp": 70,
+    "attack": 85,
+    "defense": 65,
+    "sp_attack": 105,
+    "sp_defense": 85,
+    "speed": 120,
+    "total": 530,
+    "url": "https://yakkun.com/ch/zukan/n254"
+  },
+  {
+    "id": "n254m",
+    "name": "メガジュカイン",
+    "types": [
+      "くさ",
+      "ドラゴン"
+    ],
+    "no": "254",
+    "hp": 70,
+    "attack": 110,
+    "defense": 75,
+    "sp_attack": 145,
+    "sp_defense": 85,
+    "speed": 145,
+    "total": 630,
+    "url": "https://yakkun.com/ch/zukan/n254m"
+  },
+  {
+    "id": "n257",
+    "name": "バシャーモ",
+    "types": [
+      "ほのお",
+      "かくとう"
+    ],
+    "no": "257",
+    "hp": 80,
+    "attack": 120,
+    "defense": 70,
+    "sp_attack": 110,
+    "sp_defense": 70,
+    "speed": 80,
+    "total": 530,
+    "url": "https://yakkun.com/ch/zukan/n257"
+  },
+  {
+    "id": "n257m",
+    "name": "メガバシャーモ",
+    "types": [
+      "ほのお",
+      "かくとう"
+    ],
+    "no": "257",
+    "hp": 80,
+    "attack": 160,
+    "defense": 80,
+    "sp_attack": 130,
+    "sp_defense": 80,
+    "speed": 100,
+    "total": 630,
+    "url": "https://yakkun.com/ch/zukan/n257m"
+  },
+  {
+    "id": "n260",
+    "name": "ラグラージ",
+    "types": [
+      "みず",
+      "じめん"
+    ],
+    "no": "260",
+    "hp": 100,
+    "attack": 110,
+    "defense": 90,
+    "sp_attack": 85,
+    "sp_defense": 90,
+    "speed": 60,
+    "total": 535,
+    "url": "https://yakkun.com/ch/zukan/n260"
+  },
+  {
+    "id": "n260m",
+    "name": "メガラグラージ",
+    "types": [
+      "みず",
+      "じめん"
+    ],
+    "no": "260",
+    "hp": 100,
+    "attack": 150,
+    "defense": 110,
+    "sp_attack": 95,
+    "sp_defense": 110,
+    "speed": 70,
+    "total": 635,
+    "url": "https://yakkun.com/ch/zukan/n260m"
+  },
+  {
+    "id": "n279",
+    "name": "ペリッパー",
+    "types": [
+      "みず",
+      "ひこう"
+    ],
+    "no": "279",
+    "hp": 60,
+    "attack": 50,
+    "defense": 100,
+    "sp_attack": 95,
+    "sp_defense": 70,
+    "speed": 65,
+    "total": 440,
+    "url": "https://yakkun.com/ch/zukan/n279"
+  },
+  {
+    "id": "n282",
+    "name": "サーナイト",
+    "types": [
+      "エスパー",
+      "フェアリー"
+    ],
+    "no": "282",
+    "hp": 68,
+    "attack": 65,
+    "defense": 65,
+    "sp_attack": 125,
+    "sp_defense": 115,
+    "speed": 80,
+    "total": 518,
+    "url": "https://yakkun.com/ch/zukan/n282"
+  },
+  {
+    "id": "n282m",
+    "name": "メガサーナイト",
+    "types": [
+      "エスパー",
+      "フェアリー"
+    ],
+    "no": "282",
+    "hp": 68,
+    "attack": 85,
+    "defense": 65,
+    "sp_attack": 165,
+    "sp_defense": 135,
+    "speed": 100,
+    "total": 618,
+    "url": "https://yakkun.com/ch/zukan/n282m"
+  },
+  {
+    "id": "n302",
+    "name": "ヤミラミ",
+    "types": [
+      "あく",
+      "ゴースト"
+    ],
+    "no": "302",
+    "hp": 50,
+    "attack": 75,
+    "defense": 75,
+    "sp_attack": 65,
+    "sp_defense": 65,
+    "speed": 50,
+    "total": 380,
+    "url": "https://yakkun.com/ch/zukan/n302"
+  },
+  {
+    "id": "n302m",
+    "name": "メガヤミラミ",
+    "types": [
+      "あく",
+      "ゴースト"
+    ],
+    "no": "302",
+    "hp": 50,
+    "attack": 85,
+    "defense": 125,
+    "sp_attack": 85,
+    "sp_defense": 115,
+    "speed": 20,
+    "total": 480,
+    "url": "https://yakkun.com/ch/zukan/n302m"
+  },
+  {
+    "id": "n303",
+    "name": "クチート",
+    "types": [
+      "はがね",
+      "フェアリー"
+    ],
+    "no": "303",
+    "hp": 50,
+    "attack": 85,
+    "defense": 85,
+    "sp_attack": 55,
+    "sp_defense": 55,
+    "speed": 50,
+    "total": 380,
+    "url": "https://yakkun.com/ch/zukan/n303"
+  },
+  {
+    "id": "n303m",
+    "name": "メガクチート",
+    "types": [
+      "はがね",
+      "フェアリー"
+    ],
+    "no": "303",
+    "hp": 50,
+    "attack": 105,
+    "defense": 125,
+    "sp_attack": 55,
+    "sp_defense": 95,
+    "speed": 50,
+    "total": 480,
+    "url": "https://yakkun.com/ch/zukan/n303m"
+  },
+  {
+    "id": "n306",
+    "name": "ボスゴドラ",
+    "types": [
+      "はがね",
+      "いわ"
+    ],
+    "no": "306",
+    "hp": 70,
+    "attack": 110,
+    "defense": 180,
+    "sp_attack": 60,
+    "sp_defense": 60,
+    "speed": 50,
+    "total": 530,
+    "url": "https://yakkun.com/ch/zukan/n306"
+  },
+  {
+    "id": "n306m",
+    "name": "メガボスゴドラ",
+    "types": [
+      "はがね"
+    ],
+    "no": "306",
+    "hp": 70,
+    "attack": 140,
+    "defense": 230,
+    "sp_attack": 60,
+    "sp_defense": 80,
+    "speed": 50,
+    "total": 630,
+    "url": "https://yakkun.com/ch/zukan/n306m"
+  },
+  {
+    "id": "n308",
+    "name": "チャーレム",
+    "types": [
+      "かくとう",
+      "エスパー"
+    ],
+    "no": "308",
+    "hp": 60,
+    "attack": 60,
+    "defense": 75,
+    "sp_attack": 60,
+    "sp_defense": 75,
+    "speed": 80,
+    "total": 410,
+    "url": "https://yakkun.com/ch/zukan/n308"
+  },
+  {
+    "id": "n308m",
+    "name": "メガチャーレム",
+    "types": [
+      "かくとう",
+      "エスパー"
+    ],
+    "no": "308",
+    "hp": 60,
+    "attack": 100,
+    "defense": 85,
+    "sp_attack": 80,
+    "sp_defense": 85,
+    "speed": 100,
+    "total": 510,
+    "url": "https://yakkun.com/ch/zukan/n308m"
+  },
+  {
+    "id": "n310",
+    "name": "ライボルト",
+    "types": [
+      "でんき"
+    ],
+    "no": "310",
+    "hp": 70,
+    "attack": 75,
+    "defense": 60,
+    "sp_attack": 105,
+    "sp_defense": 60,
+    "speed": 105,
+    "total": 475,
+    "url": "https://yakkun.com/ch/zukan/n310"
+  },
+  {
+    "id": "n310m",
+    "name": "メガライボルト",
+    "types": [
+      "でんき"
+    ],
+    "no": "310",
+    "hp": 70,
+    "attack": 75,
+    "defense": 80,
+    "sp_attack": 135,
+    "sp_defense": 80,
+    "speed": 135,
+    "total": 575,
+    "url": "https://yakkun.com/ch/zukan/n310m"
+  },
+  {
+    "id": "n319",
+    "name": "サメハダー",
+    "types": [
+      "みず",
+      "あく"
+    ],
+    "no": "319",
+    "hp": 70,
+    "attack": 120,
+    "defense": 40,
+    "sp_attack": 95,
+    "sp_defense": 40,
+    "speed": 95,
+    "total": 460,
+    "url": "https://yakkun.com/ch/zukan/n319"
+  },
+  {
+    "id": "n319m",
+    "name": "メガサメハダー",
+    "types": [
+      "みず",
+      "あく"
+    ],
+    "no": "319",
+    "hp": 70,
+    "attack": 140,
+    "defense": 70,
+    "sp_attack": 110,
+    "sp_defense": 65,
+    "speed": 105,
+    "total": 560,
+    "url": "https://yakkun.com/ch/zukan/n319m"
+  },
+  {
+    "id": "n323",
+    "name": "バクーダ",
+    "types": [
+      "ほのお",
+      "じめん"
+    ],
+    "no": "323",
+    "hp": 70,
+    "attack": 100,
+    "defense": 70,
+    "sp_attack": 105,
+    "sp_defense": 75,
+    "speed": 40,
+    "total": 460,
+    "url": "https://yakkun.com/ch/zukan/n323"
+  },
+  {
+    "id": "n323m",
+    "name": "メガバクーダ",
+    "types": [
+      "ほのお",
+      "じめん"
+    ],
+    "no": "323",
+    "hp": 70,
+    "attack": 120,
+    "defense": 100,
+    "sp_attack": 145,
+    "sp_defense": 105,
+    "speed": 20,
+    "total": 560,
+    "url": "https://yakkun.com/ch/zukan/n323m"
+  },
+  {
+    "id": "n324",
+    "name": "コータス",
+    "types": [
+      "ほのお"
+    ],
+    "no": "324",
+    "hp": 70,
+    "attack": 85,
+    "defense": 140,
+    "sp_attack": 85,
+    "sp_defense": 70,
+    "speed": 20,
+    "total": 470,
+    "url": "https://yakkun.com/ch/zukan/n324"
+  },
+  {
+    "id": "n334",
+    "name": "チルタリス",
+    "types": [
+      "ドラゴン",
+      "ひこう"
+    ],
+    "no": "334",
+    "hp": 75,
+    "attack": 70,
+    "defense": 90,
+    "sp_attack": 70,
+    "sp_defense": 105,
+    "speed": 80,
+    "total": 490,
+    "url": "https://yakkun.com/ch/zukan/n334"
+  },
+  {
+    "id": "n334m",
+    "name": "メガチルタリス",
+    "types": [
+      "ドラゴン",
+      "フェアリー"
+    ],
+    "no": "334",
+    "hp": 75,
+    "attack": 110,
+    "defense": 110,
+    "sp_attack": 110,
+    "sp_defense": 105,
+    "speed": 80,
+    "total": 590,
+    "url": "https://yakkun.com/ch/zukan/n334m"
+  },
+  {
+    "id": "n350",
+    "name": "ミロカロス",
+    "types": [
+      "みず"
+    ],
+    "no": "350",
+    "hp": 95,
+    "attack": 60,
+    "defense": 79,
+    "sp_attack": 100,
+    "sp_defense": 125,
+    "speed": 81,
+    "total": 540,
+    "url": "https://yakkun.com/ch/zukan/n350"
+  },
+  {
+    "id": "n351",
+    "name": "ポワルン",
+    "types": [
+      "ノーマル"
+    ],
+    "no": "351",
+    "hp": 70,
+    "attack": 70,
+    "defense": 70,
+    "sp_attack": 70,
+    "sp_defense": 70,
+    "speed": 70,
+    "total": 420,
+    "url": "https://yakkun.com/ch/zukan/n351"
+  },
+  {
+    "id": "n351f",
+    "name": "ポワルン(太陽)",
+    "types": [
+      "ほのお"
+    ],
+    "no": "351",
+    "hp": 70,
+    "attack": 70,
+    "defense": 70,
+    "sp_attack": 70,
+    "sp_defense": 70,
+    "speed": 70,
+    "total": 420,
+    "url": "https://yakkun.com/ch/zukan/n351f"
+  },
+  {
+    "id": "n351i",
+    "name": "ポワルン(雪雲)",
+    "types": [
+      "こおり"
+    ],
+    "no": "351",
+    "hp": 70,
+    "attack": 70,
+    "defense": 70,
+    "sp_attack": 70,
+    "sp_defense": 70,
+    "speed": 70,
+    "total": 420,
+    "url": "https://yakkun.com/ch/zukan/n351i"
+  },
+  {
+    "id": "n351w",
+    "name": "ポワルン(雨水)",
+    "types": [
+      "みず"
+    ],
+    "no": "351",
+    "hp": 70,
+    "attack": 70,
+    "defense": 70,
+    "sp_attack": 70,
+    "sp_defense": 70,
+    "speed": 70,
+    "total": 420,
+    "url": "https://yakkun.com/ch/zukan/n351w"
+  },
+  {
+    "id": "n354",
+    "name": "ジュペッタ",
+    "types": [
+      "ゴースト"
+    ],
+    "no": "354",
+    "hp": 64,
+    "attack": 115,
+    "defense": 65,
+    "sp_attack": 83,
+    "sp_defense": 63,
+    "speed": 65,
+    "total": 455,
+    "url": "https://yakkun.com/ch/zukan/n354"
+  },
+  {
+    "id": "n354m",
+    "name": "メガジュペッタ",
+    "types": [
+      "ゴースト"
+    ],
+    "no": "354",
+    "hp": 64,
+    "attack": 165,
+    "defense": 75,
+    "sp_attack": 93,
+    "sp_defense": 83,
+    "speed": 75,
+    "total": 555,
+    "url": "https://yakkun.com/ch/zukan/n354m"
+  },
+  {
+    "id": "n358",
+    "name": "チリーン",
+    "types": [
+      "エスパー"
+    ],
+    "no": "358",
+    "hp": 75,
+    "attack": 50,
+    "defense": 80,
+    "sp_attack": 95,
+    "sp_defense": 90,
+    "speed": 65,
+    "total": 455,
+    "url": "https://yakkun.com/ch/zukan/n358"
+  },
+  {
+    "id": "n358m",
+    "name": "メガチリーン",
+    "types": [
+      "エスパー",
+      "はがね"
+    ],
+    "no": "358",
+    "hp": 75,
+    "attack": 50,
+    "defense": 110,
+    "sp_attack": 135,
+    "sp_defense": 120,
+    "speed": 65,
+    "total": 555,
+    "url": "https://yakkun.com/ch/zukan/n358m"
+  },
+  {
+    "id": "n359",
+    "name": "アブソル",
+    "types": [
+      "あく"
+    ],
+    "no": "359",
+    "hp": 65,
+    "attack": 130,
+    "defense": 60,
+    "sp_attack": 75,
+    "sp_defense": 60,
+    "speed": 75,
+    "total": 465,
+    "url": "https://yakkun.com/ch/zukan/n359"
+  },
+  {
+    "id": "n359m",
+    "name": "メガアブソル",
+    "types": [
+      "あく"
+    ],
+    "no": "359",
+    "hp": 65,
+    "attack": 150,
+    "defense": 60,
+    "sp_attack": 115,
+    "sp_defense": 60,
+    "speed": 115,
+    "total": 565,
+    "url": "https://yakkun.com/ch/zukan/n359m"
+  },
+  {
+    "id": "n362",
+    "name": "オニゴーリ",
+    "types": [
+      "こおり"
+    ],
+    "no": "362",
+    "hp": 80,
+    "attack": 80,
+    "defense": 80,
+    "sp_attack": 80,
+    "sp_defense": 80,
+    "speed": 80,
+    "total": 480,
+    "url": "https://yakkun.com/ch/zukan/n362"
+  },
+  {
+    "id": "n362m",
+    "name": "メガオニゴーリ",
+    "types": [
+      "こおり"
+    ],
+    "no": "362",
+    "hp": 80,
+    "attack": 120,
+    "defense": 80,
+    "sp_attack": 120,
+    "sp_defense": 80,
+    "speed": 100,
+    "total": 580,
+    "url": "https://yakkun.com/ch/zukan/n362m"
+  },
+  {
+    "id": "n376",
+    "name": "メタグロス",
+    "types": [
+      "はがね",
+      "エスパー"
+    ],
+    "no": "376",
+    "hp": 80,
+    "attack": 135,
+    "defense": 130,
+    "sp_attack": 95,
+    "sp_defense": 90,
+    "speed": 70,
+    "total": 600,
+    "url": "https://yakkun.com/ch/zukan/n376"
+  },
+  {
+    "id": "n376m",
+    "name": "メガメタグロス",
+    "types": [
+      "はがね",
+      "エスパー"
+    ],
+    "no": "376",
+    "hp": 80,
+    "attack": 145,
+    "defense": 150,
+    "sp_attack": 105,
+    "sp_defense": 110,
+    "speed": 110,
+    "total": 700,
+    "url": "https://yakkun.com/ch/zukan/n376m"
+  },
+  {
+    "id": "n389",
+    "name": "ドダイトス",
+    "types": [
+      "くさ",
+      "じめん"
+    ],
+    "no": "389",
+    "hp": 95,
+    "attack": 109,
+    "defense": 105,
+    "sp_attack": 75,
+    "sp_defense": 85,
+    "speed": 56,
+    "total": 525,
+    "url": "https://yakkun.com/ch/zukan/n389"
+  },
+  {
+    "id": "n392",
+    "name": "ゴウカザル",
+    "types": [
+      "ほのお",
+      "かくとう"
+    ],
+    "no": "392",
+    "hp": 76,
+    "attack": 104,
+    "defense": 71,
+    "sp_attack": 104,
+    "sp_defense": 71,
+    "speed": 108,
+    "total": 534,
+    "url": "https://yakkun.com/ch/zukan/n392"
+  },
+  {
+    "id": "n395",
+    "name": "エンペルト",
+    "types": [
+      "みず",
+      "はがね"
+    ],
+    "no": "395",
+    "hp": 84,
+    "attack": 86,
+    "defense": 88,
+    "sp_attack": 111,
+    "sp_defense": 101,
+    "speed": 60,
+    "total": 530,
+    "url": "https://yakkun.com/ch/zukan/n395"
+  },
+  {
+    "id": "n398",
+    "name": "ムクホーク",
+    "types": [
+      "ノーマル",
+      "ひこう"
+    ],
+    "no": "398",
+    "hp": 85,
+    "attack": 120,
+    "defense": 70,
+    "sp_attack": 50,
+    "sp_defense": 60,
+    "speed": 100,
+    "total": 485,
+    "url": "https://yakkun.com/ch/zukan/n398"
+  },
+  {
+    "id": "n398m",
+    "name": "メガムクホーク",
+    "types": [
+      "かくとう",
+      "ひこう"
+    ],
+    "no": "398",
+    "hp": 85,
+    "attack": 140,
+    "defense": 100,
+    "sp_attack": 60,
+    "sp_defense": 90,
+    "speed": 110,
+    "total": 585,
+    "url": "https://yakkun.com/ch/zukan/n398m"
+  },
+  {
+    "id": "n405",
+    "name": "レントラー",
+    "types": [
+      "でんき"
+    ],
+    "no": "405",
+    "hp": 80,
+    "attack": 120,
+    "defense": 79,
+    "sp_attack": 95,
+    "sp_defense": 79,
+    "speed": 70,
+    "total": 523,
+    "url": "https://yakkun.com/ch/zukan/n405"
+  },
+  {
+    "id": "n407",
+    "name": "ロズレイド",
+    "types": [
+      "くさ",
+      "どく"
+    ],
+    "no": "407",
+    "hp": 60,
+    "attack": 70,
+    "defense": 65,
+    "sp_attack": 125,
+    "sp_defense": 105,
+    "speed": 90,
+    "total": 515,
+    "url": "https://yakkun.com/ch/zukan/n407"
+  },
+  {
+    "id": "n409",
+    "name": "ラムパルド",
+    "types": [
+      "いわ"
+    ],
+    "no": "409",
+    "hp": 97,
+    "attack": 165,
+    "defense": 60,
+    "sp_attack": 65,
+    "sp_defense": 50,
+    "speed": 58,
+    "total": 495,
+    "url": "https://yakkun.com/ch/zukan/n409"
+  },
+  {
+    "id": "n411",
+    "name": "トリデプス",
+    "types": [
+      "いわ",
+      "はがね"
+    ],
+    "no": "411",
+    "hp": 60,
+    "attack": 52,
+    "defense": 168,
+    "sp_attack": 47,
+    "sp_defense": 138,
+    "speed": 30,
+    "total": 495,
+    "url": "https://yakkun.com/ch/zukan/n411"
+  },
+  {
+    "id": "n428",
+    "name": "ミミロップ",
+    "types": [
+      "ノーマル"
+    ],
+    "no": "428",
+    "hp": 65,
+    "attack": 76,
+    "defense": 84,
+    "sp_attack": 54,
+    "sp_defense": 96,
+    "speed": 105,
+    "total": 480,
+    "url": "https://yakkun.com/ch/zukan/n428"
+  },
+  {
+    "id": "n428m",
+    "name": "メガミミロップ",
+    "types": [
+      "ノーマル",
+      "かくとう"
+    ],
+    "no": "428",
+    "hp": 65,
+    "attack": 136,
+    "defense": 94,
+    "sp_attack": 54,
+    "sp_defense": 96,
+    "speed": 135,
+    "total": 580,
+    "url": "https://yakkun.com/ch/zukan/n428m"
+  },
+  {
+    "id": "n442",
+    "name": "ミカルゲ",
+    "types": [
+      "ゴースト",
+      "あく"
+    ],
+    "no": "442",
+    "hp": 50,
+    "attack": 92,
+    "defense": 108,
+    "sp_attack": 92,
+    "sp_defense": 108,
+    "speed": 35,
+    "total": 485,
+    "url": "https://yakkun.com/ch/zukan/n442"
+  },
+  {
+    "id": "n445",
+    "name": "ガブリアス",
+    "types": [
+      "ドラゴン",
+      "じめん"
+    ],
+    "no": "445",
+    "hp": 108,
+    "attack": 130,
+    "defense": 95,
+    "sp_attack": 80,
+    "sp_defense": 85,
+    "speed": 102,
+    "total": 600,
+    "url": "https://yakkun.com/ch/zukan/n445"
+  },
+  {
+    "id": "n445m",
+    "name": "メガガブリアス",
+    "types": [
+      "ドラゴン",
+      "じめん"
+    ],
+    "no": "445",
+    "hp": 108,
+    "attack": 170,
+    "defense": 115,
+    "sp_attack": 120,
+    "sp_defense": 95,
+    "speed": 92,
+    "total": 700,
+    "url": "https://yakkun.com/ch/zukan/n445m"
+  },
+  {
+    "id": "n448",
+    "name": "ルカリオ",
+    "types": [
+      "かくとう",
+      "はがね"
+    ],
+    "no": "448",
+    "hp": 70,
+    "attack": 110,
+    "defense": 70,
+    "sp_attack": 115,
+    "sp_defense": 70,
+    "speed": 90,
+    "total": 525,
+    "url": "https://yakkun.com/ch/zukan/n448"
+  },
+  {
+    "id": "n448m",
+    "name": "メガルカリオ",
+    "types": [
+      "かくとう",
+      "はがね"
+    ],
+    "no": "448",
+    "hp": 70,
+    "attack": 145,
+    "defense": 88,
+    "sp_attack": 140,
+    "sp_defense": 70,
+    "speed": 112,
+    "total": 625,
+    "url": "https://yakkun.com/ch/zukan/n448m"
+  },
+  {
+    "id": "n450",
+    "name": "カバルドン",
+    "types": [
+      "じめん"
+    ],
+    "no": "450",
+    "hp": 108,
+    "attack": 112,
+    "defense": 118,
+    "sp_attack": 68,
+    "sp_defense": 72,
+    "speed": 47,
+    "total": 525,
+    "url": "https://yakkun.com/ch/zukan/n450"
+  },
+  {
+    "id": "n454",
+    "name": "ドクロッグ",
+    "types": [
+      "どく",
+      "かくとう"
+    ],
+    "no": "454",
+    "hp": 83,
+    "attack": 106,
+    "defense": 65,
+    "sp_attack": 86,
+    "sp_defense": 65,
+    "speed": 85,
+    "total": 490,
+    "url": "https://yakkun.com/ch/zukan/n454"
+  },
+  {
+    "id": "n460",
+    "name": "ユキノオー",
+    "types": [
+      "くさ",
+      "こおり"
+    ],
+    "no": "460",
+    "hp": 90,
+    "attack": 92,
+    "defense": 75,
+    "sp_attack": 92,
+    "sp_defense": 85,
+    "speed": 60,
+    "total": 494,
+    "url": "https://yakkun.com/ch/zukan/n460"
+  },
+  {
+    "id": "n460m",
+    "name": "メガユキノオー",
+    "types": [
+      "くさ",
+      "こおり"
+    ],
+    "no": "460",
+    "hp": 90,
+    "attack": 132,
+    "defense": 105,
+    "sp_attack": 132,
+    "sp_defense": 105,
+    "speed": 30,
+    "total": 594,
+    "url": "https://yakkun.com/ch/zukan/n460m"
+  },
+  {
+    "id": "n461",
+    "name": "マニューラ",
+    "types": [
+      "あく",
+      "こおり"
+    ],
+    "no": "461",
+    "hp": 70,
+    "attack": 120,
+    "defense": 65,
+    "sp_attack": 45,
+    "sp_defense": 85,
+    "speed": 125,
+    "total": 510,
+    "url": "https://yakkun.com/ch/zukan/n461"
+  },
+  {
+    "id": "n464",
+    "name": "ドサイドン",
+    "types": [
+      "じめん",
+      "いわ"
+    ],
+    "no": "464",
+    "hp": 115,
+    "attack": 140,
+    "defense": 130,
+    "sp_attack": 55,
+    "sp_defense": 55,
+    "speed": 40,
+    "total": 535,
+    "url": "https://yakkun.com/ch/zukan/n464"
+  },
+  {
+    "id": "n470",
+    "name": "リーフィア",
+    "types": [
+      "くさ"
+    ],
+    "no": "470",
+    "hp": 65,
+    "attack": 110,
+    "defense": 130,
+    "sp_attack": 60,
+    "sp_defense": 65,
+    "speed": 95,
+    "total": 525,
+    "url": "https://yakkun.com/ch/zukan/n470"
+  },
+  {
+    "id": "n471",
+    "name": "グレイシア",
+    "types": [
+      "こおり"
+    ],
+    "no": "471",
+    "hp": 65,
+    "attack": 60,
+    "defense": 110,
+    "sp_attack": 130,
+    "sp_defense": 95,
+    "speed": 65,
+    "total": 525,
+    "url": "https://yakkun.com/ch/zukan/n471"
+  },
+  {
+    "id": "n472",
+    "name": "グライオン",
+    "types": [
+      "じめん",
+      "ひこう"
+    ],
+    "no": "472",
+    "hp": 75,
+    "attack": 95,
+    "defense": 125,
+    "sp_attack": 45,
+    "sp_defense": 75,
+    "speed": 95,
+    "total": 510,
+    "url": "https://yakkun.com/ch/zukan/n472"
+  },
+  {
+    "id": "n473",
+    "name": "マンムー",
+    "types": [
+      "こおり",
+      "じめん"
+    ],
+    "no": "473",
+    "hp": 110,
+    "attack": 130,
+    "defense": 80,
+    "sp_attack": 70,
+    "sp_defense": 60,
+    "speed": 80,
+    "total": 530,
+    "url": "https://yakkun.com/ch/zukan/n473"
+  },
+  {
+    "id": "n475",
+    "name": "エルレイド",
+    "types": [
+      "エスパー",
+      "かくとう"
+    ],
+    "no": "475",
+    "hp": 68,
+    "attack": 125,
+    "defense": 65,
+    "sp_attack": 65,
+    "sp_defense": 115,
+    "speed": 80,
+    "total": 518,
+    "url": "https://yakkun.com/ch/zukan/n475"
+  },
+  {
+    "id": "n475m",
+    "name": "メガエルレイド",
+    "types": [
+      "エスパー",
+      "かくとう"
+    ],
+    "no": "475",
+    "hp": 68,
+    "attack": 165,
+    "defense": 95,
+    "sp_attack": 65,
+    "sp_defense": 115,
+    "speed": 110,
+    "total": 618,
+    "url": "https://yakkun.com/ch/zukan/n475m"
+  },
+  {
+    "id": "n478",
+    "name": "ユキメノコ",
+    "types": [
+      "こおり",
+      "ゴースト"
+    ],
+    "no": "478",
+    "hp": 70,
+    "attack": 80,
+    "defense": 70,
+    "sp_attack": 80,
+    "sp_defense": 70,
+    "speed": 110,
+    "total": 480,
+    "url": "https://yakkun.com/ch/zukan/n478"
+  },
+  {
+    "id": "n478m",
+    "name": "メガユキメノコ",
+    "types": [
+      "こおり",
+      "ゴースト"
+    ],
+    "no": "478",
+    "hp": 70,
+    "attack": 80,
+    "defense": 70,
+    "sp_attack": 140,
+    "sp_defense": 100,
+    "speed": 120,
+    "total": 580,
+    "url": "https://yakkun.com/ch/zukan/n478m"
+  },
+  {
+    "id": "n479",
+    "name": "ロトム",
+    "types": [
+      "でんき",
+      "ゴースト"
+    ],
+    "no": "479",
+    "hp": 50,
+    "attack": 50,
+    "defense": 77,
+    "sp_attack": 95,
+    "sp_defense": 77,
+    "speed": 91,
+    "total": 440,
+    "url": "https://yakkun.com/ch/zukan/n479"
+  },
+  {
+    "id": "n479c",
+    "name": "カットロトム",
+    "types": [
+      "でんき",
+      "くさ"
+    ],
+    "no": "479",
+    "hp": 50,
+    "attack": 65,
+    "defense": 107,
+    "sp_attack": 105,
+    "sp_defense": 107,
+    "speed": 86,
+    "total": 520,
+    "url": "https://yakkun.com/ch/zukan/n479c"
+  },
+  {
+    "id": "n479f",
+    "name": "フロストロトム",
+    "types": [
+      "でんき",
+      "こおり"
+    ],
+    "no": "479",
+    "hp": 50,
+    "attack": 65,
+    "defense": 107,
+    "sp_attack": 105,
+    "sp_defense": 107,
+    "speed": 86,
+    "total": 520,
+    "url": "https://yakkun.com/ch/zukan/n479f"
+  },
+  {
+    "id": "n479h",
+    "name": "ヒートロトム",
+    "types": [
+      "でんき",
+      "ほのお"
+    ],
+    "no": "479",
+    "hp": 50,
+    "attack": 65,
+    "defense": 107,
+    "sp_attack": 105,
+    "sp_defense": 107,
+    "speed": 86,
+    "total": 520,
+    "url": "https://yakkun.com/ch/zukan/n479h"
+  },
+  {
+    "id": "n479s",
+    "name": "スピンロトム",
+    "types": [
+      "でんき",
+      "ひこう"
+    ],
+    "no": "479",
+    "hp": 50,
+    "attack": 65,
+    "defense": 107,
+    "sp_attack": 105,
+    "sp_defense": 107,
+    "speed": 86,
+    "total": 520,
+    "url": "https://yakkun.com/ch/zukan/n479s"
+  },
+  {
+    "id": "n479w",
+    "name": "ウォッシュロトム",
+    "types": [
+      "でんき",
+      "みず"
+    ],
+    "no": "479",
+    "hp": 50,
+    "attack": 65,
+    "defense": 107,
+    "sp_attack": 105,
+    "sp_defense": 107,
+    "speed": 86,
+    "total": 520,
+    "url": "https://yakkun.com/ch/zukan/n479w"
+  },
+  {
+    "id": "n497",
+    "name": "ジャローダ",
+    "types": [
+      "くさ"
+    ],
+    "no": "497",
+    "hp": 75,
+    "attack": 75,
+    "defense": 95,
+    "sp_attack": 75,
+    "sp_defense": 95,
+    "speed": 113,
+    "total": 528,
+    "url": "https://yakkun.com/ch/zukan/n497"
+  },
+  {
+    "id": "n500",
+    "name": "エンブオー",
+    "types": [
+      "ほのお",
+      "かくとう"
+    ],
+    "no": "500",
+    "hp": 110,
+    "attack": 123,
+    "defense": 65,
+    "sp_attack": 100,
+    "sp_defense": 65,
+    "speed": 65,
+    "total": 528,
+    "url": "https://yakkun.com/ch/zukan/n500"
+  },
+  {
+    "id": "n500m",
+    "name": "メガエンブオー",
+    "types": [
+      "ほのお",
+      "かくとう"
+    ],
+    "no": "500",
+    "hp": 110,
+    "attack": 148,
+    "defense": 75,
+    "sp_attack": 110,
+    "sp_defense": 110,
+    "speed": 75,
+    "total": 628,
+    "url": "https://yakkun.com/ch/zukan/n500m"
+  },
+  {
+    "id": "n503",
+    "name": "ダイケンキ",
+    "types": [
+      "みず"
+    ],
+    "no": "503",
+    "hp": 95,
+    "attack": 100,
+    "defense": 85,
+    "sp_attack": 108,
+    "sp_defense": 70,
+    "speed": 70,
+    "total": 528,
+    "url": "https://yakkun.com/ch/zukan/n503"
+  },
+  {
+    "id": "n503h",
+    "name": "ダイケンキ(ヒスイ)",
+    "types": [
+      "みず",
+      "あく"
+    ],
+    "no": "503",
+    "hp": 90,
+    "attack": 108,
+    "defense": 80,
+    "sp_attack": 100,
+    "sp_defense": 65,
+    "speed": 85,
+    "total": 528,
+    "url": "https://yakkun.com/ch/zukan/n503h"
+  },
+  {
+    "id": "n505",
+    "name": "ミルホッグ",
+    "types": [
+      "ノーマル"
+    ],
+    "no": "505",
+    "hp": 60,
+    "attack": 85,
+    "defense": 69,
+    "sp_attack": 60,
+    "sp_defense": 69,
+    "speed": 77,
+    "total": 420,
+    "url": "https://yakkun.com/ch/zukan/n505"
+  },
+  {
+    "id": "n510",
+    "name": "レパルダス",
+    "types": [
+      "あく"
+    ],
+    "no": "510",
+    "hp": 64,
+    "attack": 88,
+    "defense": 50,
+    "sp_attack": 88,
+    "sp_defense": 50,
+    "speed": 106,
+    "total": 446,
+    "url": "https://yakkun.com/ch/zukan/n510"
+  },
+  {
+    "id": "n512",
+    "name": "ヤナッキー",
+    "types": [
+      "くさ"
+    ],
+    "no": "512",
+    "hp": 75,
+    "attack": 98,
+    "defense": 63,
+    "sp_attack": 98,
+    "sp_defense": 63,
+    "speed": 101,
+    "total": 498,
+    "url": "https://yakkun.com/ch/zukan/n512"
+  },
+  {
+    "id": "n514",
+    "name": "バオッキー",
+    "types": [
+      "ほのお"
+    ],
+    "no": "514",
+    "hp": 75,
+    "attack": 98,
+    "defense": 63,
+    "sp_attack": 98,
+    "sp_defense": 63,
+    "speed": 101,
+    "total": 498,
+    "url": "https://yakkun.com/ch/zukan/n514"
+  },
+  {
+    "id": "n516",
+    "name": "ヒヤッキー",
+    "types": [
+      "みず"
+    ],
+    "no": "516",
+    "hp": 75,
+    "attack": 98,
+    "defense": 63,
+    "sp_attack": 98,
+    "sp_defense": 63,
+    "speed": 101,
+    "total": 498,
+    "url": "https://yakkun.com/ch/zukan/n516"
+  },
+  {
+    "id": "n518",
+    "name": "ムシャーナ",
+    "types": [
+      "エスパー"
+    ],
+    "no": "518",
+    "hp": 116,
+    "attack": 55,
+    "defense": 85,
+    "sp_attack": 107,
+    "sp_defense": 95,
+    "speed": 29,
+    "total": 487,
+    "url": "https://yakkun.com/ch/zukan/n518"
+  },
+  {
+    "id": "n530",
+    "name": "ドリュウズ",
+    "types": [
+      "じめん",
+      "はがね"
+    ],
+    "no": "530",
+    "hp": 110,
+    "attack": 135,
+    "defense": 60,
+    "sp_attack": 50,
+    "sp_defense": 65,
+    "speed": 88,
+    "total": 508,
+    "url": "https://yakkun.com/ch/zukan/n530"
+  },
+  {
+    "id": "n530m",
+    "name": "メガドリュウズ",
+    "types": [
+      "じめん",
+      "はがね"
+    ],
+    "no": "530",
+    "hp": 110,
+    "attack": 165,
+    "defense": 100,
+    "sp_attack": 65,
+    "sp_defense": 65,
+    "speed": 103,
+    "total": 608,
+    "url": "https://yakkun.com/ch/zukan/n530m"
+  },
+  {
+    "id": "n531",
+    "name": "タブンネ",
+    "types": [
+      "ノーマル"
+    ],
+    "no": "531",
+    "hp": 103,
+    "attack": 60,
+    "defense": 86,
+    "sp_attack": 60,
+    "sp_defense": 86,
+    "speed": 50,
+    "total": 445,
+    "url": "https://yakkun.com/ch/zukan/n531"
+  },
+  {
+    "id": "n531m",
+    "name": "メガタブンネ",
+    "types": [
+      "ノーマル",
+      "フェアリー"
+    ],
+    "no": "531",
+    "hp": 103,
+    "attack": 60,
+    "defense": 126,
+    "sp_attack": 80,
+    "sp_defense": 126,
+    "speed": 50,
+    "total": 545,
+    "url": "https://yakkun.com/ch/zukan/n531m"
+  },
+  {
+    "id": "n534",
+    "name": "ローブシン",
+    "types": [
+      "かくとう"
+    ],
+    "no": "534",
+    "hp": 105,
+    "attack": 140,
+    "defense": 95,
+    "sp_attack": 55,
+    "sp_defense": 65,
+    "speed": 45,
+    "total": 505,
+    "url": "https://yakkun.com/ch/zukan/n534"
+  },
+  {
+    "id": "n545",
+    "name": "ペンドラー",
+    "types": [
+      "むし",
+      "どく"
+    ],
+    "no": "545",
+    "hp": 60,
+    "attack": 100,
+    "defense": 89,
+    "sp_attack": 55,
+    "sp_defense": 69,
+    "speed": 112,
+    "total": 485,
+    "url": "https://yakkun.com/ch/zukan/n545"
+  },
+  {
+    "id": "n545m",
+    "name": "メガペンドラー",
+    "types": [
+      "むし",
+      "どく"
+    ],
+    "no": "545",
+    "hp": 60,
+    "attack": 140,
+    "defense": 149,
+    "sp_attack": 75,
+    "sp_defense": 99,
+    "speed": 62,
+    "total": 585,
+    "url": "https://yakkun.com/ch/zukan/n545m"
+  },
+  {
+    "id": "n547",
+    "name": "エルフーン",
+    "types": [
+      "くさ",
+      "フェアリー"
+    ],
+    "no": "547",
+    "hp": 60,
+    "attack": 67,
+    "defense": 85,
+    "sp_attack": 77,
+    "sp_defense": 75,
+    "speed": 116,
+    "total": 480,
+    "url": "https://yakkun.com/ch/zukan/n547"
+  },
+  {
+    "id": "n553",
+    "name": "ワルビアル",
+    "types": [
+      "じめん",
+      "あく"
+    ],
+    "no": "553",
+    "hp": 95,
+    "attack": 117,
+    "defense": 80,
+    "sp_attack": 65,
+    "sp_defense": 70,
+    "speed": 92,
+    "total": 519,
+    "url": "https://yakkun.com/ch/zukan/n553"
+  },
+  {
+    "id": "n560",
+    "name": "ズルズキン",
+    "types": [
+      "あく",
+      "かくとう"
+    ],
+    "no": "560",
+    "hp": 65,
+    "attack": 90,
+    "defense": 115,
+    "sp_attack": 45,
+    "sp_defense": 115,
+    "speed": 58,
+    "total": 488,
+    "url": "https://yakkun.com/ch/zukan/n560"
+  },
+  {
+    "id": "n560m",
+    "name": "メガズルズキン",
+    "types": [
+      "あく",
+      "かくとう"
+    ],
+    "no": "560",
+    "hp": 65,
+    "attack": 130,
+    "defense": 135,
+    "sp_attack": 55,
+    "sp_defense": 135,
+    "speed": 68,
+    "total": 588,
+    "url": "https://yakkun.com/ch/zukan/n560m"
+  },
+  {
+    "id": "n563",
+    "name": "デスカーン",
+    "types": [
+      "ゴースト"
+    ],
+    "no": "563",
+    "hp": 58,
+    "attack": 50,
+    "defense": 145,
+    "sp_attack": 95,
+    "sp_defense": 105,
+    "speed": 30,
+    "total": 483,
+    "url": "https://yakkun.com/ch/zukan/n563"
+  },
+  {
+    "id": "n569",
+    "name": "ダストダス",
+    "types": [
+      "どく"
+    ],
+    "no": "569",
+    "hp": 80,
+    "attack": 95,
+    "defense": 82,
+    "sp_attack": 60,
+    "sp_defense": 82,
+    "speed": 75,
+    "total": 474,
+    "url": "https://yakkun.com/ch/zukan/n569"
+  },
+  {
+    "id": "n571",
+    "name": "ゾロアーク",
+    "types": [
+      "あく"
+    ],
+    "no": "571",
+    "hp": 60,
+    "attack": 105,
+    "defense": 60,
+    "sp_attack": 120,
+    "sp_defense": 60,
+    "speed": 105,
+    "total": 510,
+    "url": "https://yakkun.com/ch/zukan/n571"
+  },
+  {
+    "id": "n571h",
+    "name": "ゾロアーク(ヒスイ)",
+    "types": [
+      "ノーマル",
+      "ゴースト"
+    ],
+    "no": "571",
+    "hp": 55,
+    "attack": 100,
+    "defense": 60,
+    "sp_attack": 125,
+    "sp_defense": 60,
+    "speed": 110,
+    "total": 510,
+    "url": "https://yakkun.com/ch/zukan/n571h"
+  },
+  {
+    "id": "n579",
+    "name": "ランクルス",
+    "types": [
+      "エスパー"
+    ],
+    "no": "579",
+    "hp": 110,
+    "attack": 65,
+    "defense": 75,
+    "sp_attack": 125,
+    "sp_defense": 85,
+    "speed": 30,
+    "total": 490,
+    "url": "https://yakkun.com/ch/zukan/n579"
+  },
+  {
+    "id": "n584",
+    "name": "バイバニラ",
+    "types": [
+      "こおり"
+    ],
+    "no": "584",
+    "hp": 71,
+    "attack": 95,
+    "defense": 85,
+    "sp_attack": 110,
+    "sp_defense": 95,
+    "speed": 79,
+    "total": 535,
+    "url": "https://yakkun.com/ch/zukan/n584"
+  },
+  {
+    "id": "n587",
+    "name": "エモンガ",
+    "types": [
+      "でんき",
+      "ひこう"
+    ],
+    "no": "587",
+    "hp": 55,
+    "attack": 75,
+    "defense": 60,
+    "sp_attack": 75,
+    "sp_defense": 60,
+    "speed": 103,
+    "total": 428,
+    "url": "https://yakkun.com/ch/zukan/n587"
+  },
+  {
+    "id": "n604",
+    "name": "シビルドン",
+    "types": [
+      "でんき"
+    ],
+    "no": "604",
+    "hp": 85,
+    "attack": 115,
+    "defense": 80,
+    "sp_attack": 105,
+    "sp_defense": 80,
+    "speed": 50,
+    "total": 515,
+    "url": "https://yakkun.com/ch/zukan/n604"
+  },
+  {
+    "id": "n604m",
+    "name": "メガシビルドン",
+    "types": [
+      "でんき"
+    ],
+    "no": "604",
+    "hp": 85,
+    "attack": 145,
+    "defense": 80,
+    "sp_attack": 135,
+    "sp_defense": 90,
+    "speed": 80,
+    "total": 615,
+    "url": "https://yakkun.com/ch/zukan/n604m"
+  },
+  {
+    "id": "n609",
+    "name": "シャンデラ",
+    "types": [
+      "ゴースト",
+      "ほのお"
+    ],
+    "no": "609",
+    "hp": 60,
+    "attack": 55,
+    "defense": 90,
+    "sp_attack": 145,
+    "sp_defense": 90,
+    "speed": 80,
+    "total": 520,
+    "url": "https://yakkun.com/ch/zukan/n609"
+  },
+  {
+    "id": "n609m",
+    "name": "メガシャンデラ",
+    "types": [
+      "ゴースト",
+      "ほのお"
+    ],
+    "no": "609",
+    "hp": 60,
+    "attack": 75,
+    "defense": 110,
+    "sp_attack": 175,
+    "sp_defense": 110,
+    "speed": 90,
+    "total": 620,
+    "url": "https://yakkun.com/ch/zukan/n609m"
+  },
+  {
+    "id": "n614",
+    "name": "ツンベアー",
+    "types": [
+      "こおり"
+    ],
+    "no": "614",
+    "hp": 95,
+    "attack": 130,
+    "defense": 80,
+    "sp_attack": 70,
+    "sp_defense": 80,
+    "speed": 50,
+    "total": 505,
+    "url": "https://yakkun.com/ch/zukan/n614"
+  },
+  {
+    "id": "n618",
+    "name": "マッギョ",
+    "types": [
+      "じめん",
+      "でんき"
+    ],
+    "no": "618",
+    "hp": 109,
+    "attack": 66,
+    "defense": 84,
+    "sp_attack": 81,
+    "sp_defense": 99,
+    "speed": 32,
+    "total": 471,
+    "url": "https://yakkun.com/ch/zukan/n618"
+  },
+  {
+    "id": "n618g",
+    "name": "マッギョ(ガラル)",
+    "types": [
+      "じめん",
+      "はがね"
+    ],
+    "no": "618",
+    "hp": 109,
+    "attack": 81,
+    "defense": 99,
+    "sp_attack": 66,
+    "sp_defense": 84,
+    "speed": 32,
+    "total": 471,
+    "url": "https://yakkun.com/ch/zukan/n618g"
+  },
+  {
+    "id": "n623",
+    "name": "ゴルーグ",
+    "types": [
+      "じめん",
+      "ゴースト"
+    ],
+    "no": "623",
+    "hp": 89,
+    "attack": 124,
+    "defense": 80,
+    "sp_attack": 55,
+    "sp_defense": 80,
+    "speed": 55,
+    "total": 483,
+    "url": "https://yakkun.com/ch/zukan/n623"
+  },
+  {
+    "id": "n623m",
+    "name": "メガゴルーグ",
+    "types": [
+      "じめん",
+      "ゴースト"
+    ],
+    "no": "623",
+    "hp": 89,
+    "attack": 159,
+    "defense": 105,
+    "sp_attack": 70,
+    "sp_defense": 105,
+    "speed": 55,
+    "total": 583,
+    "url": "https://yakkun.com/ch/zukan/n623m"
+  },
+  {
+    "id": "n635",
+    "name": "サザンドラ",
+    "types": [
+      "あく",
+      "ドラゴン"
+    ],
+    "no": "635",
+    "hp": 92,
+    "attack": 105,
+    "defense": 90,
+    "sp_attack": 125,
+    "sp_defense": 90,
+    "speed": 98,
+    "total": 600,
+    "url": "https://yakkun.com/ch/zukan/n635"
+  },
+  {
+    "id": "n637",
+    "name": "ウルガモス",
+    "types": [
+      "むし",
+      "ほのお"
+    ],
+    "no": "637",
+    "hp": 85,
+    "attack": 60,
+    "defense": 65,
+    "sp_attack": 135,
+    "sp_defense": 105,
+    "speed": 100,
+    "total": 550,
+    "url": "https://yakkun.com/ch/zukan/n637"
+  },
+  {
+    "id": "n652",
+    "name": "ブリガロン",
+    "types": [
+      "くさ",
+      "かくとう"
+    ],
+    "no": "652",
+    "hp": 88,
+    "attack": 107,
+    "defense": 122,
+    "sp_attack": 74,
+    "sp_defense": 75,
+    "speed": 64,
+    "total": 530,
+    "url": "https://yakkun.com/ch/zukan/n652"
+  },
+  {
+    "id": "n652m",
+    "name": "メガブリガロン",
+    "types": [
+      "くさ",
+      "かくとう"
+    ],
+    "no": "652",
+    "hp": 88,
+    "attack": 137,
+    "defense": 172,
+    "sp_attack": 74,
+    "sp_defense": 115,
+    "speed": 44,
+    "total": 630,
+    "url": "https://yakkun.com/ch/zukan/n652m"
+  },
+  {
+    "id": "n655",
+    "name": "マフォクシー",
+    "types": [
+      "ほのお",
+      "エスパー"
+    ],
+    "no": "655",
+    "hp": 75,
+    "attack": 69,
+    "defense": 72,
+    "sp_attack": 114,
+    "sp_defense": 100,
+    "speed": 104,
+    "total": 534,
+    "url": "https://yakkun.com/ch/zukan/n655"
+  },
+  {
+    "id": "n655m",
+    "name": "メガマフォクシー",
+    "types": [
+      "ほのお",
+      "エスパー"
+    ],
+    "no": "655",
+    "hp": 75,
+    "attack": 69,
+    "defense": 72,
+    "sp_attack": 159,
+    "sp_defense": 125,
+    "speed": 134,
+    "total": 634,
+    "url": "https://yakkun.com/ch/zukan/n655m"
+  },
+  {
+    "id": "n658",
+    "name": "ゲッコウガ",
+    "types": [
+      "みず",
+      "あく"
+    ],
+    "no": "658",
+    "hp": 72,
+    "attack": 95,
+    "defense": 67,
+    "sp_attack": 103,
+    "sp_defense": 71,
+    "speed": 122,
+    "total": 530,
+    "url": "https://yakkun.com/ch/zukan/n658"
+  },
+  {
+    "id": "n658m",
+    "name": "メガゲッコウガ",
+    "types": [
+      "みず",
+      "あく"
+    ],
+    "no": "658",
+    "hp": 72,
+    "attack": 125,
+    "defense": 77,
+    "sp_attack": 133,
+    "sp_defense": 81,
+    "speed": 142,
+    "total": 630,
+    "url": "https://yakkun.com/ch/zukan/n658m"
+  },
+  {
+    "id": "n660",
+    "name": "ホルード",
+    "types": [
+      "ノーマル",
+      "じめん"
+    ],
+    "no": "660",
+    "hp": 85,
+    "attack": 56,
+    "defense": 77,
+    "sp_attack": 50,
+    "sp_defense": 77,
+    "speed": 78,
+    "total": 423,
+    "url": "https://yakkun.com/ch/zukan/n660"
+  },
+  {
+    "id": "n663",
+    "name": "ファイアロー",
+    "types": [
+      "ほのお",
+      "ひこう"
+    ],
+    "no": "663",
+    "hp": 78,
+    "attack": 81,
+    "defense": 71,
+    "sp_attack": 74,
+    "sp_defense": 69,
+    "speed": 126,
+    "total": 499,
+    "url": "https://yakkun.com/ch/zukan/n663"
+  },
+  {
+    "id": "n666",
+    "name": "ビビヨン",
+    "types": [
+      "むし",
+      "ひこう"
+    ],
+    "no": "666",
+    "hp": 80,
+    "attack": 52,
+    "defense": 50,
+    "sp_attack": 90,
+    "sp_defense": 50,
+    "speed": 89,
+    "total": 411,
+    "url": "https://yakkun.com/ch/zukan/n666"
+  },
+  {
+    "id": "n668",
+    "name": "カエンジシ",
+    "types": [
+      "ほのお",
+      "ノーマル"
+    ],
+    "no": "668",
+    "hp": 86,
+    "attack": 68,
+    "defense": 72,
+    "sp_attack": 109,
+    "sp_defense": 66,
+    "speed": 106,
+    "total": 507,
+    "url": "https://yakkun.com/ch/zukan/n668"
+  },
+  {
+    "id": "n668m",
+    "name": "メガカエンジシ",
+    "types": [
+      "ほのお",
+      "ノーマル"
+    ],
+    "no": "668",
+    "hp": 86,
+    "attack": 88,
+    "defense": 92,
+    "sp_attack": 129,
+    "sp_defense": 86,
+    "speed": 126,
+    "total": 607,
+    "url": "https://yakkun.com/ch/zukan/n668m"
+  },
+  {
+    "id": "n670e",
+    "name": "フラエッテ(えいえん)",
+    "types": [
+      "フェアリー"
+    ],
+    "no": "670",
+    "hp": 74,
+    "attack": 65,
+    "defense": 67,
+    "sp_attack": 125,
+    "sp_defense": 128,
+    "speed": 92,
+    "total": 551,
+    "url": "https://yakkun.com/ch/zukan/n670e"
+  },
+  {
+    "id": "n670m",
+    "name": "メガフラエッテ",
+    "types": [
+      "フェアリー"
+    ],
+    "no": "670",
+    "hp": 74,
+    "attack": 85,
+    "defense": 87,
+    "sp_attack": 155,
+    "sp_defense": 148,
+    "speed": 102,
+    "total": 651,
+    "url": "https://yakkun.com/ch/zukan/n670m"
+  },
+  {
+    "id": "n671",
+    "name": "フラージェス",
+    "types": [
+      "フェアリー"
+    ],
+    "no": "671",
+    "hp": 78,
+    "attack": 65,
+    "defense": 68,
+    "sp_attack": 112,
+    "sp_defense": 154,
+    "speed": 75,
+    "total": 552,
+    "url": "https://yakkun.com/ch/zukan/n671"
+  },
+  {
+    "id": "n675",
+    "name": "ゴロンダ",
+    "types": [
+      "かくとう",
+      "あく"
+    ],
+    "no": "675",
+    "hp": 95,
+    "attack": 124,
+    "defense": 78,
+    "sp_attack": 69,
+    "sp_defense": 71,
+    "speed": 58,
+    "total": 495,
+    "url": "https://yakkun.com/ch/zukan/n675"
+  },
+  {
+    "id": "n676",
+    "name": "トリミアン",
+    "types": [
+      "ノーマル"
+    ],
+    "no": "676",
+    "hp": 75,
+    "attack": 80,
+    "defense": 60,
+    "sp_attack": 65,
+    "sp_defense": 90,
+    "speed": 102,
+    "total": 472,
+    "url": "https://yakkun.com/ch/zukan/n676"
+  },
+  {
+    "id": "n678",
+    "name": "ニャオニクス♂",
+    "types": [
+      "エスパー"
+    ],
+    "no": "678",
+    "hp": 74,
+    "attack": 48,
+    "defense": 76,
+    "sp_attack": 83,
+    "sp_defense": 81,
+    "speed": 104,
+    "total": 466,
+    "url": "https://yakkun.com/ch/zukan/n678"
+  },
+  {
+    "id": "n678f",
+    "name": "ニャオニクス♀",
+    "types": [
+      "エスパー"
+    ],
+    "no": "678",
+    "hp": 74,
+    "attack": 48,
+    "defense": 76,
+    "sp_attack": 83,
+    "sp_defense": 81,
+    "speed": 104,
+    "total": 466,
+    "url": "https://yakkun.com/ch/zukan/n678f"
+  },
+  {
+    "id": "n678fm",
+    "name": "メガニャオニクス♀",
+    "types": [
+      "エスパー"
+    ],
+    "no": "678",
+    "hp": 74,
+    "attack": 48,
+    "defense": 76,
+    "sp_attack": 143,
+    "sp_defense": 101,
+    "speed": 124,
+    "total": 566,
+    "url": "https://yakkun.com/ch/zukan/n678fm"
+  },
+  {
+    "id": "n678m",
+    "name": "メガニャオニクス♂",
+    "types": [
+      "エスパー"
+    ],
+    "no": "678",
+    "hp": 74,
+    "attack": 48,
+    "defense": 76,
+    "sp_attack": 143,
+    "sp_defense": 101,
+    "speed": 124,
+    "total": 566,
+    "url": "https://yakkun.com/ch/zukan/n678m"
+  },
+  {
+    "id": "n681",
+    "name": "ギルガルド(シールド)",
+    "types": [
+      "はがね",
+      "ゴースト"
+    ],
+    "no": "681",
+    "hp": 60,
+    "attack": 50,
+    "defense": 140,
+    "sp_attack": 50,
+    "sp_defense": 140,
+    "speed": 60,
+    "total": 500,
+    "url": "https://yakkun.com/ch/zukan/n681"
+  },
+  {
+    "id": "n681b",
+    "name": "ギルガルド(ブレード)",
+    "types": [
+      "はがね",
+      "ゴースト"
+    ],
+    "no": "681",
+    "hp": 60,
+    "attack": 140,
+    "defense": 50,
+    "sp_attack": 140,
+    "sp_defense": 50,
+    "speed": 60,
+    "total": 500,
+    "url": "https://yakkun.com/ch/zukan/n681b"
+  },
+  {
+    "id": "n683",
+    "name": "フレフワン",
+    "types": [
+      "フェアリー"
+    ],
+    "no": "683",
+    "hp": 101,
+    "attack": 72,
+    "defense": 72,
+    "sp_attack": 99,
+    "sp_defense": 89,
+    "speed": 29,
+    "total": 462,
+    "url": "https://yakkun.com/ch/zukan/n683"
+  },
+  {
+    "id": "n685",
+    "name": "ペロリーム",
+    "types": [
+      "フェアリー"
+    ],
+    "no": "685",
+    "hp": 82,
+    "attack": 80,
+    "defense": 86,
+    "sp_attack": 85,
+    "sp_defense": 75,
+    "speed": 72,
+    "total": 480,
+    "url": "https://yakkun.com/ch/zukan/n685"
+  },
+  {
+    "id": "n687",
+    "name": "カラマネロ",
+    "types": [
+      "あく",
+      "エスパー"
+    ],
+    "no": "687",
+    "hp": 86,
+    "attack": 92,
+    "defense": 88,
+    "sp_attack": 68,
+    "sp_defense": 75,
+    "speed": 73,
+    "total": 482,
+    "url": "https://yakkun.com/ch/zukan/n687"
+  },
+  {
+    "id": "n687m",
+    "name": "メガカラマネロ",
+    "types": [
+      "あく",
+      "エスパー"
+    ],
+    "no": "687",
+    "hp": 86,
+    "attack": 102,
+    "defense": 88,
+    "sp_attack": 98,
+    "sp_defense": 120,
+    "speed": 88,
+    "total": 582,
+    "url": "https://yakkun.com/ch/zukan/n687m"
+  },
+  {
+    "id": "n689",
+    "name": "ガメノデス",
+    "types": [
+      "いわ",
+      "みず"
+    ],
+    "no": "689",
+    "hp": 72,
+    "attack": 105,
+    "defense": 115,
+    "sp_attack": 54,
+    "sp_defense": 86,
+    "speed": 68,
+    "total": 500,
+    "url": "https://yakkun.com/ch/zukan/n689"
+  },
+  {
+    "id": "n689m",
+    "name": "メガガメノデス",
+    "types": [
+      "いわ",
+      "かくとう"
+    ],
+    "no": "689",
+    "hp": 72,
+    "attack": 140,
+    "defense": 130,
+    "sp_attack": 64,
+    "sp_defense": 106,
+    "speed": 88,
+    "total": 600,
+    "url": "https://yakkun.com/ch/zukan/n689m"
+  },
+  {
+    "id": "n691",
+    "name": "ドラミドロ",
+    "types": [
+      "どく",
+      "ドラゴン"
+    ],
+    "no": "691",
+    "hp": 65,
+    "attack": 75,
+    "defense": 90,
+    "sp_attack": 97,
+    "sp_defense": 123,
+    "speed": 44,
+    "total": 494,
+    "url": "https://yakkun.com/ch/zukan/n691"
+  },
+  {
+    "id": "n691m",
+    "name": "メガドラミドロ",
+    "types": [
+      "どく",
+      "ドラゴン"
+    ],
+    "no": "691",
+    "hp": 65,
+    "attack": 85,
+    "defense": 105,
+    "sp_attack": 132,
+    "sp_defense": 163,
+    "speed": 44,
+    "total": 594,
+    "url": "https://yakkun.com/ch/zukan/n691m"
+  },
+  {
+    "id": "n693",
+    "name": "ブロスター",
+    "types": [
+      "みず"
+    ],
+    "no": "693",
+    "hp": 71,
+    "attack": 73,
+    "defense": 88,
+    "sp_attack": 120,
+    "sp_defense": 89,
+    "speed": 59,
+    "total": 500,
+    "url": "https://yakkun.com/ch/zukan/n693"
+  },
+  {
+    "id": "n695",
+    "name": "エレザード",
+    "types": [
+      "でんき",
+      "ノーマル"
+    ],
+    "no": "695",
+    "hp": 62,
+    "attack": 55,
+    "defense": 52,
+    "sp_attack": 109,
+    "sp_defense": 94,
+    "speed": 109,
+    "total": 481,
+    "url": "https://yakkun.com/ch/zukan/n695"
+  },
+  {
+    "id": "n697",
+    "name": "ガチゴラス",
+    "types": [
+      "いわ",
+      "ドラゴン"
+    ],
+    "no": "697",
+    "hp": 82,
+    "attack": 121,
+    "defense": 119,
+    "sp_attack": 69,
+    "sp_defense": 59,
+    "speed": 71,
+    "total": 521,
+    "url": "https://yakkun.com/ch/zukan/n697"
+  },
+  {
+    "id": "n699",
+    "name": "アマルルガ",
+    "types": [
+      "いわ",
+      "こおり"
+    ],
+    "no": "699",
+    "hp": 123,
+    "attack": 77,
+    "defense": 72,
+    "sp_attack": 99,
+    "sp_defense": 92,
+    "speed": 58,
+    "total": 521,
+    "url": "https://yakkun.com/ch/zukan/n699"
+  },
+  {
+    "id": "n700",
+    "name": "ニンフィア",
+    "types": [
+      "フェアリー"
+    ],
+    "no": "700",
+    "hp": 95,
+    "attack": 65,
+    "defense": 65,
+    "sp_attack": 110,
+    "sp_defense": 130,
+    "speed": 60,
+    "total": 525,
+    "url": "https://yakkun.com/ch/zukan/n700"
+  },
+  {
+    "id": "n701",
+    "name": "ルチャブル",
+    "types": [
+      "かくとう",
+      "ひこう"
+    ],
+    "no": "701",
+    "hp": 78,
+    "attack": 92,
+    "defense": 75,
+    "sp_attack": 74,
+    "sp_defense": 63,
+    "speed": 118,
+    "total": 500,
+    "url": "https://yakkun.com/ch/zukan/n701"
+  },
+  {
+    "id": "n701m",
+    "name": "メガルチャブル",
+    "types": [
+      "かくとう",
+      "ひこう"
+    ],
+    "no": "701",
+    "hp": 78,
+    "attack": 137,
+    "defense": 100,
+    "sp_attack": 74,
+    "sp_defense": 93,
+    "speed": 118,
+    "total": 600,
+    "url": "https://yakkun.com/ch/zukan/n701m"
+  },
+  {
+    "id": "n702",
+    "name": "デデンネ",
+    "types": [
+      "でんき",
+      "フェアリー"
+    ],
+    "no": "702",
+    "hp": 67,
+    "attack": 58,
+    "defense": 57,
+    "sp_attack": 81,
+    "sp_defense": 67,
+    "speed": 101,
+    "total": 431,
+    "url": "https://yakkun.com/ch/zukan/n702"
+  },
+  {
+    "id": "n706",
+    "name": "ヌメルゴン",
+    "types": [
+      "ドラゴン"
+    ],
+    "no": "706",
+    "hp": 90,
+    "attack": 100,
+    "defense": 70,
+    "sp_attack": 110,
+    "sp_defense": 150,
+    "speed": 80,
+    "total": 600,
+    "url": "https://yakkun.com/ch/zukan/n706"
+  },
+  {
+    "id": "n706h",
+    "name": "ヌメルゴン(ヒスイ)",
+    "types": [
+      "はがね",
+      "ドラゴン"
+    ],
+    "no": "706",
+    "hp": 80,
+    "attack": 100,
+    "defense": 100,
+    "sp_attack": 110,
+    "sp_defense": 150,
+    "speed": 60,
+    "total": 600,
+    "url": "https://yakkun.com/ch/zukan/n706h"
+  },
+  {
+    "id": "n707",
+    "name": "クレッフィ",
+    "types": [
+      "はがね",
+      "フェアリー"
+    ],
+    "no": "707",
+    "hp": 57,
+    "attack": 80,
+    "defense": 91,
+    "sp_attack": 80,
+    "sp_defense": 87,
+    "speed": 75,
+    "total": 470,
+    "url": "https://yakkun.com/ch/zukan/n707"
+  },
+  {
+    "id": "n709",
+    "name": "オーロット",
+    "types": [
+      "ゴースト",
+      "くさ"
+    ],
+    "no": "709",
+    "hp": 85,
+    "attack": 110,
+    "defense": 76,
+    "sp_attack": 65,
+    "sp_defense": 82,
+    "speed": 56,
+    "total": 474,
+    "url": "https://yakkun.com/ch/zukan/n709"
+  },
+  {
+    "id": "n711",
+    "name": "パンプジン(普通)",
+    "types": [
+      "ゴースト",
+      "くさ"
+    ],
+    "no": "711",
+    "hp": 65,
+    "attack": 90,
+    "defense": 122,
+    "sp_attack": 58,
+    "sp_defense": 75,
+    "speed": 84,
+    "total": 494,
+    "url": "https://yakkun.com/ch/zukan/n711"
+  },
+  {
+    "id": "n711k",
+    "name": "パンプジン(特大)",
+    "types": [
+      "ゴースト",
+      "くさ"
+    ],
+    "no": "711",
+    "hp": 85,
+    "attack": 100,
+    "defense": 122,
+    "sp_attack": 58,
+    "sp_defense": 75,
+    "speed": 54,
+    "total": 494,
+    "url": "https://yakkun.com/ch/zukan/n711k"
+  },
+  {
+    "id": "n711l",
+    "name": "パンプジン(大)",
+    "types": [
+      "ゴースト",
+      "くさ"
+    ],
+    "no": "711",
+    "hp": 75,
+    "attack": 95,
+    "defense": 122,
+    "sp_attack": 58,
+    "sp_defense": 75,
+    "speed": 69,
+    "total": 494,
+    "url": "https://yakkun.com/ch/zukan/n711l"
+  },
+  {
+    "id": "n711s",
+    "name": "パンプジン(小)",
+    "types": [
+      "ゴースト",
+      "くさ"
+    ],
+    "no": "711",
+    "hp": 55,
+    "attack": 85,
+    "defense": 122,
+    "sp_attack": 58,
+    "sp_defense": 75,
+    "speed": 99,
+    "total": 494,
+    "url": "https://yakkun.com/ch/zukan/n711s"
+  },
+  {
+    "id": "n713",
+    "name": "クレベース",
+    "types": [
+      "こおり"
+    ],
+    "no": "713",
+    "hp": 95,
+    "attack": 117,
+    "defense": 184,
+    "sp_attack": 44,
+    "sp_defense": 46,
+    "speed": 28,
+    "total": 514,
+    "url": "https://yakkun.com/ch/zukan/n713"
+  },
+  {
+    "id": "n713h",
+    "name": "クレベース(ヒスイ)",
+    "types": [
+      "こおり",
+      "いわ"
+    ],
+    "no": "713",
+    "hp": 95,
+    "attack": 127,
+    "defense": 184,
+    "sp_attack": 34,
+    "sp_defense": 36,
+    "speed": 38,
+    "total": 514,
+    "url": "https://yakkun.com/ch/zukan/n713h"
+  },
+  {
+    "id": "n715",
+    "name": "オンバーン",
+    "types": [
+      "ひこう",
+      "ドラゴン"
+    ],
+    "no": "715",
+    "hp": 85,
+    "attack": 70,
+    "defense": 80,
+    "sp_attack": 97,
+    "sp_defense": 80,
+    "speed": 123,
+    "total": 535,
+    "url": "https://yakkun.com/ch/zukan/n715"
+  },
+  {
+    "id": "n724",
+    "name": "ジュナイパー",
+    "types": [
+      "くさ",
+      "ゴースト"
+    ],
+    "no": "724",
+    "hp": 78,
+    "attack": 107,
+    "defense": 75,
+    "sp_attack": 100,
+    "sp_defense": 100,
+    "speed": 70,
+    "total": 530,
+    "url": "https://yakkun.com/ch/zukan/n724"
+  },
+  {
+    "id": "n724h",
+    "name": "ジュナイパー(ヒスイ)",
+    "types": [
+      "くさ",
+      "かくとう"
+    ],
+    "no": "724",
+    "hp": 88,
+    "attack": 112,
+    "defense": 80,
+    "sp_attack": 95,
+    "sp_defense": 95,
+    "speed": 60,
+    "total": 530,
+    "url": "https://yakkun.com/ch/zukan/n724h"
+  },
+  {
+    "id": "n727",
+    "name": "ガオガエン",
+    "types": [
+      "ほのお",
+      "あく"
+    ],
+    "no": "727",
+    "hp": 95,
+    "attack": 115,
+    "defense": 90,
+    "sp_attack": 80,
+    "sp_defense": 90,
+    "speed": 60,
+    "total": 530,
+    "url": "https://yakkun.com/ch/zukan/n727"
+  },
+  {
+    "id": "n730",
+    "name": "アシレーヌ",
+    "types": [
+      "みず",
+      "フェアリー"
+    ],
+    "no": "730",
+    "hp": 80,
+    "attack": 74,
+    "defense": 74,
+    "sp_attack": 126,
+    "sp_defense": 116,
+    "speed": 60,
+    "total": 530,
+    "url": "https://yakkun.com/ch/zukan/n730"
+  },
+  {
+    "id": "n733",
+    "name": "ドデカバシ",
+    "types": [
+      "ノーマル",
+      "ひこう"
+    ],
+    "no": "733",
+    "hp": 80,
+    "attack": 120,
+    "defense": 75,
+    "sp_attack": 75,
+    "sp_defense": 75,
+    "speed": 60,
+    "total": 485,
+    "url": "https://yakkun.com/ch/zukan/n733"
+  },
+  {
+    "id": "n740",
+    "name": "ケケンカニ",
+    "types": [
+      "かくとう",
+      "こおり"
+    ],
+    "no": "740",
+    "hp": 97,
+    "attack": 132,
+    "defense": 77,
+    "sp_attack": 62,
+    "sp_defense": 67,
+    "speed": 43,
+    "total": 478,
+    "url": "https://yakkun.com/ch/zukan/n740"
+  },
+  {
+    "id": "n740m",
+    "name": "メガケケンカニ",
+    "types": [
+      "かくとう",
+      "こおり"
+    ],
+    "no": "740",
+    "hp": 97,
+    "attack": 157,
+    "defense": 122,
+    "sp_attack": 62,
+    "sp_defense": 107,
+    "speed": 33,
+    "total": 578,
+    "url": "https://yakkun.com/ch/zukan/n740m"
+  },
+  {
+    "id": "n745",
+    "name": "ルガルガン(まひる)",
+    "types": [
+      "いわ"
+    ],
+    "no": "745",
+    "hp": 75,
+    "attack": 115,
+    "defense": 65,
+    "sp_attack": 55,
+    "sp_defense": 65,
+    "speed": 112,
+    "total": 487,
+    "url": "https://yakkun.com/ch/zukan/n745"
+  },
+  {
+    "id": "n745d",
+    "name": "ルガルガン(たそがれ)",
+    "types": [
+      "いわ"
+    ],
+    "no": "745",
+    "hp": 75,
+    "attack": 117,
+    "defense": 65,
+    "sp_attack": 55,
+    "sp_defense": 65,
+    "speed": 110,
+    "total": 487,
+    "url": "https://yakkun.com/ch/zukan/n745d"
+  },
+  {
+    "id": "n745f",
+    "name": "ルガルガン(まよなか)",
+    "types": [
+      "いわ"
+    ],
+    "no": "745",
+    "hp": 85,
+    "attack": 115,
+    "defense": 75,
+    "sp_attack": 55,
+    "sp_defense": 75,
+    "speed": 82,
+    "total": 487,
+    "url": "https://yakkun.com/ch/zukan/n745f"
+  },
+  {
+    "id": "n748",
+    "name": "ドヒドイデ",
+    "types": [
+      "どく",
+      "みず"
+    ],
+    "no": "748",
+    "hp": 50,
+    "attack": 63,
+    "defense": 152,
+    "sp_attack": 53,
+    "sp_defense": 142,
+    "speed": 35,
+    "total": 495,
+    "url": "https://yakkun.com/ch/zukan/n748"
+  },
+  {
+    "id": "n750",
+    "name": "バンバドロ",
+    "types": [
+      "じめん"
+    ],
+    "no": "750",
+    "hp": 100,
+    "attack": 125,
+    "defense": 100,
+    "sp_attack": 55,
+    "sp_defense": 85,
+    "speed": 35,
+    "total": 500,
+    "url": "https://yakkun.com/ch/zukan/n750"
+  },
+  {
+    "id": "n752",
+    "name": "オニシズクモ",
+    "types": [
+      "みず",
+      "むし"
+    ],
+    "no": "752",
+    "hp": 68,
+    "attack": 70,
+    "defense": 92,
+    "sp_attack": 50,
+    "sp_defense": 132,
+    "speed": 42,
+    "total": 454,
+    "url": "https://yakkun.com/ch/zukan/n752"
+  },
+  {
+    "id": "n758",
+    "name": "エンニュート",
+    "types": [
+      "どく",
+      "ほのお"
+    ],
+    "no": "758",
+    "hp": 68,
+    "attack": 64,
+    "defense": 60,
+    "sp_attack": 111,
+    "sp_defense": 60,
+    "speed": 117,
+    "total": 480,
+    "url": "https://yakkun.com/ch/zukan/n758"
+  },
+  {
+    "id": "n763",
+    "name": "アマージョ",
+    "types": [
+      "くさ"
+    ],
+    "no": "763",
+    "hp": 72,
+    "attack": 120,
+    "defense": 98,
+    "sp_attack": 50,
+    "sp_defense": 98,
+    "speed": 72,
+    "total": 510,
+    "url": "https://yakkun.com/ch/zukan/n763"
+  },
+  {
+    "id": "n765",
+    "name": "ヤレユータン",
+    "types": [
+      "ノーマル",
+      "エスパー"
+    ],
+    "no": "765",
+    "hp": 90,
+    "attack": 60,
+    "defense": 80,
+    "sp_attack": 90,
+    "sp_defense": 110,
+    "speed": 60,
+    "total": 490,
+    "url": "https://yakkun.com/ch/zukan/n765"
+  },
+  {
+    "id": "n766",
+    "name": "ナゲツケサル",
+    "types": [
+      "かくとう"
+    ],
+    "no": "766",
+    "hp": 100,
+    "attack": 120,
+    "defense": 90,
+    "sp_attack": 40,
+    "sp_defense": 60,
+    "speed": 80,
+    "total": 490,
+    "url": "https://yakkun.com/ch/zukan/n766"
+  },
+  {
+    "id": "n778",
+    "name": "ミミッキュ",
+    "types": [
+      "ゴースト",
+      "フェアリー"
+    ],
+    "no": "778",
+    "hp": 55,
+    "attack": 90,
+    "defense": 80,
+    "sp_attack": 50,
+    "sp_defense": 105,
+    "speed": 96,
+    "total": 476,
+    "url": "https://yakkun.com/ch/zukan/n778"
+  },
+  {
+    "id": "n780",
+    "name": "ジジーロン",
+    "types": [
+      "ノーマル",
+      "ドラゴン"
+    ],
+    "no": "780",
+    "hp": 78,
+    "attack": 60,
+    "defense": 85,
+    "sp_attack": 135,
+    "sp_defense": 91,
+    "speed": 36,
+    "total": 485,
+    "url": "https://yakkun.com/ch/zukan/n780"
+  },
+  {
+    "id": "n780m",
+    "name": "メガジジーロン",
+    "types": [
+      "ノーマル",
+      "ドラゴン"
+    ],
+    "no": "780",
+    "hp": 78,
+    "attack": 85,
+    "defense": 110,
+    "sp_attack": 160,
+    "sp_defense": 116,
+    "speed": 36,
+    "total": 585,
+    "url": "https://yakkun.com/ch/zukan/n780m"
+  },
+  {
+    "id": "n784",
+    "name": "ジャラランガ",
+    "types": [
+      "ドラゴン",
+      "かくとう"
+    ],
+    "no": "784",
+    "hp": 75,
+    "attack": 110,
+    "defense": 125,
+    "sp_attack": 100,
+    "sp_defense": 105,
+    "speed": 85,
+    "total": 600,
+    "url": "https://yakkun.com/ch/zukan/n784"
+  },
+  {
+    "id": "n823",
+    "name": "アーマーガア",
+    "types": [
+      "ひこう",
+      "はがね"
+    ],
+    "no": "823",
+    "hp": 98,
+    "attack": 87,
+    "defense": 105,
+    "sp_attack": 53,
+    "sp_defense": 85,
+    "speed": 67,
+    "total": 495,
+    "url": "https://yakkun.com/ch/zukan/n823"
+  },
+  {
+    "id": "n841",
+    "name": "アップリュー",
+    "types": [
+      "くさ",
+      "ドラゴン"
+    ],
+    "no": "841",
+    "hp": 70,
+    "attack": 110,
+    "defense": 80,
+    "sp_attack": 95,
+    "sp_defense": 60,
+    "speed": 70,
+    "total": 485,
+    "url": "https://yakkun.com/ch/zukan/n841"
+  },
+  {
+    "id": "n842",
+    "name": "タルップル",
+    "types": [
+      "くさ",
+      "ドラゴン"
+    ],
+    "no": "842",
+    "hp": 110,
+    "attack": 85,
+    "defense": 80,
+    "sp_attack": 100,
+    "sp_defense": 80,
+    "speed": 30,
+    "total": 485,
+    "url": "https://yakkun.com/ch/zukan/n842"
+  },
+  {
+    "id": "n844",
+    "name": "サダイジャ",
+    "types": [
+      "じめん"
+    ],
+    "no": "844",
+    "hp": 72,
+    "attack": 107,
+    "defense": 125,
+    "sp_attack": 65,
+    "sp_defense": 70,
+    "speed": 71,
+    "total": 510,
+    "url": "https://yakkun.com/ch/zukan/n844"
+  },
+  {
+    "id": "n855",
+    "name": "ポットデス",
+    "types": [
+      "ゴースト"
+    ],
+    "no": "855",
+    "hp": 60,
+    "attack": 65,
+    "defense": 65,
+    "sp_attack": 134,
+    "sp_defense": 114,
+    "speed": 70,
+    "total": 508,
+    "url": "https://yakkun.com/ch/zukan/n855"
+  },
+  {
+    "id": "n858",
+    "name": "ブリムオン",
+    "types": [
+      "エスパー",
+      "フェアリー"
+    ],
+    "no": "858",
+    "hp": 57,
+    "attack": 90,
+    "defense": 95,
+    "sp_attack": 136,
+    "sp_defense": 103,
+    "speed": 29,
+    "total": 510,
+    "url": "https://yakkun.com/ch/zukan/n858"
+  },
+  {
+    "id": "n861",
+    "name": "オーロンゲ",
+    "types": [
+      "あく",
+      "フェアリー"
+    ],
+    "no": "861",
+    "hp": 95,
+    "attack": 120,
+    "defense": 65,
+    "sp_attack": 95,
+    "sp_defense": 75,
+    "speed": 60,
+    "total": 510,
+    "url": "https://yakkun.com/ch/zukan/n861"
+  },
+  {
+    "id": "n866",
+    "name": "バリコオル",
+    "types": [
+      "こおり",
+      "エスパー"
+    ],
+    "no": "866",
+    "hp": 80,
+    "attack": 85,
+    "defense": 75,
+    "sp_attack": 110,
+    "sp_defense": 100,
+    "speed": 70,
+    "total": 520,
+    "url": "https://yakkun.com/ch/zukan/n866"
+  },
+  {
+    "id": "n867",
+    "name": "デスバーン",
+    "types": [
+      "じめん",
+      "ゴースト"
+    ],
+    "no": "867",
+    "hp": 58,
+    "attack": 95,
+    "defense": 145,
+    "sp_attack": 50,
+    "sp_defense": 105,
+    "speed": 30,
+    "total": 483,
+    "url": "https://yakkun.com/ch/zukan/n867"
+  },
+  {
+    "id": "n869",
+    "name": "マホイップ",
+    "types": [
+      "フェアリー"
+    ],
+    "no": "869",
+    "hp": 65,
+    "attack": 60,
+    "defense": 75,
+    "sp_attack": 110,
+    "sp_defense": 121,
+    "speed": 64,
+    "total": 495,
+    "url": "https://yakkun.com/ch/zukan/n869"
+  },
+  {
+    "id": "n870",
+    "name": "タイレーツ",
+    "types": [
+      "かくとう"
+    ],
+    "no": "870",
+    "hp": 65,
+    "attack": 100,
+    "defense": 100,
+    "sp_attack": 70,
+    "sp_defense": 60,
+    "speed": 75,
+    "total": 470,
+    "url": "https://yakkun.com/ch/zukan/n870"
+  },
+  {
+    "id": "n870m",
+    "name": "メガタイレーツ",
+    "types": [
+      "かくとう"
+    ],
+    "no": "870",
+    "hp": 65,
+    "attack": 135,
+    "defense": 135,
+    "sp_attack": 70,
+    "sp_defense": 65,
+    "speed": 100,
+    "total": 570,
+    "url": "https://yakkun.com/ch/zukan/n870m"
+  },
+  {
+    "id": "n877",
+    "name": "モルペコ",
+    "types": [
+      "でんき",
+      "あく"
+    ],
+    "no": "877",
+    "hp": 58,
+    "attack": 95,
+    "defense": 58,
+    "sp_attack": 70,
+    "sp_defense": 58,
+    "speed": 97,
+    "total": 436,
+    "url": "https://yakkun.com/ch/zukan/n877"
+  },
+  {
+    "id": "n887",
+    "name": "ドラパルト",
+    "types": [
+      "ドラゴン",
+      "ゴースト"
+    ],
+    "no": "887",
+    "hp": 88,
+    "attack": 120,
+    "defense": 75,
+    "sp_attack": 100,
+    "sp_defense": 75,
+    "speed": 142,
+    "total": 600,
+    "url": "https://yakkun.com/ch/zukan/n887"
+  },
+  {
+    "id": "n899",
+    "name": "アヤシシ",
+    "types": [
+      "ノーマル",
+      "エスパー"
+    ],
+    "no": "899",
+    "hp": 103,
+    "attack": 105,
+    "defense": 72,
+    "sp_attack": 105,
+    "sp_defense": 75,
+    "speed": 65,
+    "total": 525,
+    "url": "https://yakkun.com/ch/zukan/n899"
+  },
+  {
+    "id": "n900",
+    "name": "バサギリ",
+    "types": [
+      "むし",
+      "いわ"
+    ],
+    "no": "900",
+    "hp": 70,
+    "attack": 135,
+    "defense": 95,
+    "sp_attack": 45,
+    "sp_defense": 70,
+    "speed": 85,
+    "total": 500,
+    "url": "https://yakkun.com/ch/zukan/n900"
+  },
+  {
+    "id": "n902",
+    "name": "イダイトウ♂",
+    "types": [
+      "みず",
+      "ゴースト"
+    ],
+    "no": "902",
+    "hp": 120,
+    "attack": 112,
+    "defense": 65,
+    "sp_attack": 80,
+    "sp_defense": 75,
+    "speed": 78,
+    "total": 530,
+    "url": "https://yakkun.com/ch/zukan/n902"
+  },
+  {
+    "id": "n902f",
+    "name": "イダイトウ♀",
+    "types": [
+      "みず",
+      "ゴースト"
+    ],
+    "no": "902",
+    "hp": 120,
+    "attack": 92,
+    "defense": 65,
+    "sp_attack": 100,
+    "sp_defense": 75,
+    "speed": 78,
+    "total": 530,
+    "url": "https://yakkun.com/ch/zukan/n902f"
+  },
+  {
+    "id": "n903",
+    "name": "オオニューラ",
+    "types": [
+      "かくとう",
+      "どく"
+    ],
+    "no": "903",
+    "hp": 80,
+    "attack": 130,
+    "defense": 60,
+    "sp_attack": 40,
+    "sp_defense": 80,
+    "speed": 120,
+    "total": 510,
+    "url": "https://yakkun.com/ch/zukan/n903"
+  },
+  {
+    "id": "n904",
+    "name": "ハリーマン",
+    "types": [
+      "あく",
+      "どく"
+    ],
+    "no": "904",
+    "hp": 85,
+    "attack": 115,
+    "defense": 95,
+    "sp_attack": 65,
+    "sp_defense": 65,
+    "speed": 85,
+    "total": 510,
+    "url": "https://yakkun.com/ch/zukan/n904"
+  },
+  {
+    "id": "n908",
+    "name": "マスカーニャ",
+    "types": [
+      "くさ",
+      "あく"
+    ],
+    "no": "908",
+    "hp": 76,
+    "attack": 110,
+    "defense": 70,
+    "sp_attack": 81,
+    "sp_defense": 70,
+    "speed": 123,
+    "total": 530,
+    "url": "https://yakkun.com/ch/zukan/n908"
+  },
+  {
+    "id": "n911",
+    "name": "ラウドボーン",
+    "types": [
+      "ほのお",
+      "ゴースト"
+    ],
+    "no": "911",
+    "hp": 104,
+    "attack": 75,
+    "defense": 100,
+    "sp_attack": 110,
+    "sp_defense": 75,
+    "speed": 66,
+    "total": 530,
+    "url": "https://yakkun.com/ch/zukan/n911"
+  },
+  {
+    "id": "n914",
+    "name": "ウェーニバル",
+    "types": [
+      "みず",
+      "かくとう"
+    ],
+    "no": "914",
+    "hp": 85,
+    "attack": 120,
+    "defense": 80,
+    "sp_attack": 85,
+    "sp_defense": 75,
+    "speed": 85,
+    "total": 530,
+    "url": "https://yakkun.com/ch/zukan/n914"
+  },
+  {
+    "id": "n946",
+    "name": "イッカネズミ(3びき)",
+    "types": [
+      "ノーマル"
+    ],
+    "no": "925",
+    "hp": 74,
+    "attack": 75,
+    "defense": 70,
+    "sp_attack": 65,
+    "sp_defense": 75,
+    "speed": 111,
+    "total": 470,
+    "url": "https://yakkun.com/ch/zukan/n946"
+  },
+  {
+    "id": "n965",
+    "name": "キョジオーン",
+    "types": [
+      "いわ"
+    ],
+    "no": "934",
+    "hp": 100,
+    "attack": 100,
+    "defense": 130,
+    "sp_attack": 45,
+    "sp_defense": 90,
+    "speed": 35,
+    "total": 500,
+    "url": "https://yakkun.com/ch/zukan/n965"
+  },
+  {
+    "id": "n1004",
+    "name": "グレンアルマ",
+    "types": [
+      "ほのお",
+      "エスパー"
+    ],
+    "no": "936",
+    "hp": 85,
+    "attack": 60,
+    "defense": 100,
+    "sp_attack": 125,
+    "sp_defense": 80,
+    "speed": 75,
+    "total": 525,
+    "url": "https://yakkun.com/ch/zukan/n1004"
+  },
+  {
+    "id": "n1005",
+    "name": "ソウブレイズ",
+    "types": [
+      "ほのお",
+      "ゴースト"
+    ],
+    "no": "937",
+    "hp": 75,
+    "attack": 125,
+    "defense": 80,
+    "sp_attack": 60,
+    "sp_defense": 100,
+    "speed": 85,
+    "total": 525,
+    "url": "https://yakkun.com/ch/zukan/n1005"
+  },
+  {
+    "id": "n941",
+    "name": "ハラバリー",
+    "types": [
+      "でんき"
+    ],
+    "no": "939",
+    "hp": 109,
+    "attack": 64,
+    "defense": 91,
+    "sp_attack": 103,
+    "sp_defense": 83,
+    "speed": 45,
+    "total": 495,
+    "url": "https://yakkun.com/ch/zukan/n941"
+  },
+  {
+    "id": "n939",
+    "name": "スコヴィラン",
+    "types": [
+      "くさ",
+      "ほのお"
+    ],
+    "no": "952",
+    "hp": 65,
+    "attack": 108,
+    "defense": 65,
+    "sp_attack": 108,
+    "sp_defense": 65,
+    "speed": 75,
+    "total": 486,
+    "url": "https://yakkun.com/ch/zukan/n939"
+  },
+  {
+    "id": "n939m",
+    "name": "メガスコヴィラン",
+    "types": [
+      "くさ",
+      "ほのお"
+    ],
+    "no": "952",
+    "hp": 65,
+    "attack": 138,
+    "defense": 85,
+    "sp_attack": 138,
+    "sp_defense": 85,
+    "speed": 75,
+    "total": 586,
+    "url": "https://yakkun.com/ch/zukan/n939m"
+  },
+  {
+    "id": "n927",
+    "name": "クエスパトラ",
+    "types": [
+      "エスパー"
+    ],
+    "no": "956",
+    "hp": 95,
+    "attack": 60,
+    "defense": 60,
+    "sp_attack": 101,
+    "sp_defense": 60,
+    "speed": 105,
+    "total": 481,
+    "url": "https://yakkun.com/ch/zukan/n927"
+  },
+  {
+    "id": "n1002",
+    "name": "デカヌチャン",
+    "types": [
+      "フェアリー",
+      "はがね"
+    ],
+    "no": "959",
+    "hp": 85,
+    "attack": 75,
+    "defense": 77,
+    "sp_attack": 70,
+    "sp_defense": 105,
+    "speed": 94,
+    "total": 506,
+    "url": "https://yakkun.com/ch/zukan/n1002"
+  },
+  {
+    "id": "n934",
+    "name": "イルカマン(ナイーブ)",
+    "types": [
+      "みず"
+    ],
+    "no": "964",
+    "hp": 100,
+    "attack": 70,
+    "defense": 72,
+    "sp_attack": 53,
+    "sp_defense": 62,
+    "speed": 100,
+    "total": 457,
+    "url": "https://yakkun.com/ch/zukan/n934"
+  },
+  {
+    "id": "n934f",
+    "name": "イルカマン(マイティ)",
+    "types": [
+      "みず"
+    ],
+    "no": "964",
+    "hp": 100,
+    "attack": 160,
+    "defense": 97,
+    "sp_attack": 106,
+    "sp_defense": 87,
+    "speed": 100,
+    "total": 650,
+    "url": "https://yakkun.com/ch/zukan/n934f"
+  },
+  {
+    "id": "n944",
+    "name": "ミミズズ",
+    "types": [
+      "はがね"
+    ],
+    "no": "968",
+    "hp": 70,
+    "attack": 85,
+    "defense": 145,
+    "sp_attack": 60,
+    "sp_defense": 55,
+    "speed": 65,
+    "total": 480,
+    "url": "https://yakkun.com/ch/zukan/n944"
+  },
+  {
+    "id": "n967",
+    "name": "キラフロル",
+    "types": [
+      "いわ",
+      "どく"
+    ],
+    "no": "970",
+    "hp": 83,
+    "attack": 55,
+    "defense": 90,
+    "sp_attack": 130,
+    "sp_defense": 81,
+    "speed": 86,
+    "total": 525,
+    "url": "https://yakkun.com/ch/zukan/n967"
+  },
+  {
+    "id": "n967m",
+    "name": "メガキラフロル",
+    "types": [
+      "いわ",
+      "どく"
+    ],
+    "no": "970",
+    "hp": 83,
+    "attack": 90,
+    "defense": 105,
+    "sp_attack": 150,
+    "sp_defense": 96,
+    "speed": 101,
+    "total": 625,
+    "url": "https://yakkun.com/ch/zukan/n967m"
+  },
+  {
+    "id": "n925",
+    "name": "ハカドッグ",
+    "types": [
+      "ゴースト"
+    ],
+    "no": "972",
+    "hp": 72,
+    "attack": 101,
+    "defense": 100,
+    "sp_attack": 50,
+    "sp_defense": 97,
+    "speed": 68,
+    "total": 488,
+    "url": "https://yakkun.com/ch/zukan/n925"
+  },
+  {
+    "id": "n1010",
+    "name": "コノヨザル",
+    "types": [
+      "かくとう",
+      "ゴースト"
+    ],
+    "no": "979",
+    "hp": 110,
+    "attack": 115,
+    "defense": 80,
+    "sp_attack": 50,
+    "sp_defense": 90,
+    "speed": 90,
+    "total": 535,
+    "url": "https://yakkun.com/ch/zukan/n1010"
+  },
+  {
+    "id": "n928",
+    "name": "リキキリン",
+    "types": [
+      "ノーマル",
+      "エスパー"
+    ],
+    "no": "981",
+    "hp": 120,
+    "attack": 90,
+    "defense": 70,
+    "sp_attack": 110,
+    "sp_defense": 70,
+    "speed": 60,
+    "total": 520,
+    "url": "https://yakkun.com/ch/zukan/n928"
+  },
+  {
+    "id": "n1008",
+    "name": "ドドゲザン",
+    "types": [
+      "あく",
+      "はがね"
+    ],
+    "no": "983",
+    "hp": 100,
+    "attack": 135,
+    "defense": 120,
+    "sp_attack": 60,
+    "sp_defense": 85,
+    "speed": 50,
+    "total": 550,
+    "url": "https://yakkun.com/ch/zukan/n1008"
+  }
+]
