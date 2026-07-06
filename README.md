@@ -48,6 +48,47 @@ HP: 108
    python bot.py
    ```
 
+## ラズパイでの常時稼働
+
+Raspberry Pi OS 上で systemd により自動起動・自動再起動させる手順。
+
+1. クローンして環境構築
+
+   ```sh
+   cd ~
+   git clone https://github.com/906ns/pokemon-champions-bot.git
+   cd pokemon-champions-bot
+   python3 -m venv .venv
+   .venv/bin/pip install -r requirements.txt
+   cp .env.example .env
+   nano .env   # DISCORD_TOKEN=... を設定
+   ```
+
+2. 動作確認(Ctrl+C で終了)
+
+   ```sh
+   .venv/bin/python bot.py
+   ```
+
+3. systemd サービスを登録
+
+   `pokemon-bot.service` の `User` と 2 箇所のパスを自分のユーザー名に合わせて編集してから:
+
+   ```sh
+   sudo cp pokemon-bot.service /etc/systemd/system/
+   sudo systemctl daemon-reload
+   sudo systemctl enable --now pokemon-bot
+   ```
+
+4. 状態確認・ログ
+
+   ```sh
+   systemctl status pokemon-bot
+   journalctl -u pokemon-bot -f
+   ```
+
+コード更新時は `git pull` 後に `sudo systemctl restart pokemon-bot`。
+
 ## ファイル構成
 
 | ファイル | 役割 |
@@ -55,6 +96,7 @@ HP: 108
 | `bot.py` | ボット本体(検索・ボタンUI・リアクション・DM) |
 | `pokemon_data.json` | ポケモンデータ(タイプ・種族値・ポケ徹URL) |
 | `scrape_poketetsu.py` | ポケ徹からデータを再取得するスクリプト |
+| `pokemon-bot.service` | ラズパイ常時稼働用の systemd ユニット |
 | `.env` | Discordトークン(Git管理外) |
 
 ## データの更新
