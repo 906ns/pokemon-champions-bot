@@ -5,10 +5,10 @@ Wants=network-online.target
 
 [Service]
 Type=simple
-# ラズパイのユーザー名に合わせて変更(既定: pi)
-User=pi
-WorkingDirectory=/home/pi/pokemon-champions-bot
-ExecStart=/home/pi/pokemon-champions-bot/.venv/bin/python bot.py
+# ラズパイのユーザー名に合わせて変更(既定: mia)
+User=mia
+WorkingDirectory=/home/mia/pokemon-champions-bot
+ExecStart=/home/mia/pokemon-champions-bot/.venv/bin/python bot.py
 Restart=on-failure
 RestartSec=5
 
