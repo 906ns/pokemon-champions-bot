@@ -15,6 +15,12 @@ from dotenv import load_dotenv
 load_dotenv()
 TOKEN = os.getenv("DISCORD_TOKEN")
 
+# 反応するチャンネルIDの集合(カンマ区切りで複数指定可)。
+# 未設定・空なら全チャンネルで反応する。
+ALLOWED_CHANNEL_IDS: set[int] = {
+    int(ch) for ch in os.getenv("DISCORD_CHANNEL_IDS", "").split(",") if ch.strip()
+}
+
 DATA_FILE = Path(__file__).parent / "pokemon_data.json"
 MAIL_EMOJI = "📩"
 # 返信メッセージID -> ポケモンデータ(リアクションDM用)
@@ -112,6 +118,9 @@ async def on_ready():
 @client.event
 async def on_message(message: discord.Message):
     if message.author.bot:
+        return
+
+    if ALLOWED_CHANNEL_IDS and message.channel.id not in ALLOWED_CHANNEL_IDS:
         return
 
     hits = search_pokemons(message.content)
