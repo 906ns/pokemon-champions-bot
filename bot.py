@@ -15,6 +15,27 @@ from dotenv import load_dotenv
 load_dotenv()
 TOKEN = os.getenv("DISCORD_TOKEN")
 
+
+def parse_allowed_channel_ids(raw: str | None) -> set[int]:
+    """カンマ区切りのチャンネルID文字列をパースする。未設定・空なら空集合(=全チャンネル許可)。"""
+    if not raw:
+        return set()
+    ids = set()
+    for part in raw.split(","):
+        part = part.strip()
+        if not part:
+            continue
+        if not part.isdigit():
+            raise SystemExit(
+                f"ALLOWED_CHANNEL_IDS の値が不正です: {part!r} (数字のチャンネルIDをカンマ区切りで指定してください)"
+            )
+        ids.add(int(part))
+    return ids
+
+
+# 反応するチャンネルのID集合。空なら全チャンネルで反応する。
+ALLOWED_CHANNEL_IDS = parse_allowed_channel_ids(os.getenv("ALLOWED_CHANNEL_IDS"))
+
 DATA_FILE = Path(__file__).parent / "pokemon_data.json"
 MAIL_EMOJI = "📩"
 # 返信メッセージID -> ポケモンデータ(リアクションDM用)
@@ -112,6 +133,10 @@ async def on_ready():
 @client.event
 async def on_message(message: discord.Message):
     if message.author.bot:
+        return
+
+    # チャンネル制限が設定されていれば、対象外のチャンネルには反応しない
+    if ALLOWED_CHANNEL_IDS and message.channel.id not in ALLOWED_CHANNEL_IDS:
         return
 
     hits = search_pokemons(message.content)

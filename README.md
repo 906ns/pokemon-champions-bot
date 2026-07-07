@@ -42,7 +42,17 @@ HP: 108
    cp .env.example .env
    ```
 
-4. 起動
+4. (任意) 反応するチャンネルを制限する場合は、`.env` の `ALLOWED_CHANNEL_IDS` に
+   チャンネルIDをカンマ区切りで設定(空 or 未設定なら全チャンネルで反応)
+
+   ```
+   ALLOWED_CHANNEL_IDS=123456789012345678,234567890123456789
+   ```
+
+   チャンネルIDは、Discord の設定で「開発者モード」を ON にし、
+   チャンネルを右クリック →「チャンネルIDをコピー」で取得できます。
+
+5. 起動
 
    ```sh
    python bot.py
@@ -55,7 +65,8 @@ HP: 108
 | `bot.py` | ボット本体(検索・ボタンUI・リアクション・DM) |
 | `pokemon_data.json` | ポケモンデータ(タイプ・種族値・ポケ徹URL) |
 | `scrape_poketetsu.py` | ポケ徹からデータを再取得するスクリプト |
-| `.env` | Discordトークン(Git管理外) |
+| `.env` | Discordトークン・チャンネル設定(Git管理外) |
+| `.env.example` | `.env` のテンプレート |
 
 ## データの更新
 
